@@ -1,5 +1,5 @@
 /*
- * ESP32 Bluetooth audio receiver: A2DP sink -> PT8211 -> LM4881 headphones.
+ * ESP32 Bluetooth audio receiver: A2DP sink -> I2S DAC (TAD5142 on v0.3.0) -> headphones.
  * See docs/esp_bt_audio_receiver.md for the hardware.
  */
 #include "esp_log.h"

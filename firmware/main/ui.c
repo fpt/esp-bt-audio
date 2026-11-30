@@ -1,7 +1,8 @@
 /*
  * Buttons and the WS2812B status LED.
  *
- * Power button (SW5, GPIO34 through a 22k/100k divider, high = pressed):
+ * Power button (SW5, GPIO34 through a divider from VDD, high = pressed; v0.2.0
+ * 22k/100k read as a digital input, v0.3.0 56k/100k read with the ADC):
  *   long press (>= 2 s)  power off. The LED turns red once the threshold is reached;
  *                        the power actually drops when the button is released.
  *   The press that powered the board on is ignored until it is released.
@@ -123,9 +124,19 @@ static uint32_t led_pattern(const bt_status_t *st, int64_t t)
 
 /* ------------------------------------------------------------------ buttons */
 
+static bool button_level(const button_t *b)
+{
+#if CONFIG_BTR_BOARD_V030
+    if (b->gpio == CONFIG_BTR_PWR_BTN_GPIO) {
+        return power_button_pressed();
+    }
+#endif
+    return gpio_get_level(b->gpio) == (b->active_high ? 1 : 0);
+}
+
 static int button_poll(button_t *b, int64_t t)
 {
-    bool level_pressed = gpio_get_level(b->gpio) == (b->active_high ? 1 : 0);
+    bool level_pressed = button_level(b);
     int ev = BTN_NONE;
     b->stable = level_pressed == b->pressed ? 0 : b->stable + 1;
     if (b->stable >= DEBOUNCE_TICKS) {
@@ -187,7 +198,10 @@ esp_err_t ui_init(void)
         .pin_bit_mask = 1ULL << CONFIG_BTR_PWR_BTN_GPIO,
         .mode = GPIO_MODE_INPUT,   /* GPIO34: input only, external 100k pull-down */
     };
+#if !CONFIG_BTR_BOARD_V030
+    /* v0.3.0 reads it with the ADC (power.c configures the pin). */
     ESP_RETURN_ON_ERROR(gpio_config(&io), TAG, "pwr button");
+#endif
     io.pin_bit_mask = 1ULL << CONFIG_BTR_BT_BTN_GPIO;
     io.pull_up_en = GPIO_PULLUP_ENABLE;
     ESP_RETURN_ON_ERROR(gpio_config(&io), TAG, "bt button");
