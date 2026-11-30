@@ -44,7 +44,7 @@ void audio_set_rate(uint32_t hz);
 void audio_set_volume(uint8_t vol);
 void audio_stream_event(bool started);
 void audio_feed(const uint8_t *buf, uint32_t len);  /* from the A2DP data callback */
-void audio_amp_off(void);
+void audio_amp_off(void);       /* for good (power off); waits until the amp is off */
 void audio_test_tone(void);     /* CONFIG_BTR_TEST_TONE only */
 
 /* --- ui.c --- */
@@ -55,4 +55,6 @@ void power_hold(void);          /* first thing at boot: keep the LDO on */
 esp_err_t power_init(void);
 uint32_t power_battery_mv(void);  /* 0 until the first reading */
 bool power_battery_low(void);
+bool power_on_usb(void);          /* v0.3.0: VSYS from USB; always false on v0.2.0 */
+bool power_button_pressed(void);  /* v0.3.0: GPIO34 through the ADC */
 void power_off(void) __attribute__((noreturn));

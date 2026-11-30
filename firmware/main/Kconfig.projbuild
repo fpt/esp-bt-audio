@@ -17,22 +17,44 @@ menu "BT Audio Receiver"
             After this the device stays connectable (known phones can reconnect)
             but is no longer discoverable.
 
+    choice BTR_BOARD
+        prompt "i2s-power board"
+        default BTR_BOARD_V030
+
+        config BTR_BOARD_V030
+            bool "v0.3.0 (TAD5142, MCP73831, VSYS on the header)"
+            help
+                TAD5142 DAC + headphone driver: Philips I2S, 32-bit slots, no enable
+                pin (the firmware stops the I2S clocks instead). GPIO23 reads its GPO.
+                The power button on GPIO34 is read with the ADC (R9 56k), and
+                GPIO35 reads VSYS, which is the USB supply while USB is plugged in.
+
+        config BTR_BOARD_V020
+            bool "v0.2.0 / v0.1.0 (PT8211 + LM4881, TP4056 module)"
+    endchoice
+
     menu "Pins"
 
         config BTR_I2S_BCK_GPIO
-            int "I2S BCK (PT8211 BCK)"
+            int "I2S BCK"
             default 26
 
         config BTR_I2S_WS_GPIO
-            int "I2S WS (PT8211 WS)"
+            int "I2S WS (FSYNC)"
             default 25
 
         config BTR_I2S_DATA_GPIO
-            int "I2S DATA (PT8211 DIN)"
+            int "I2S DATA (DAC DIN)"
             default 27
 
         config BTR_AMP_SD_GPIO
             int "LM4881 SHUTDOWN (high = shutdown)"
+            depends on BTR_BOARD_V020
+            default 23
+
+        config BTR_DAC_GPO_GPIO
+            int "TAD5142 GPO (clock error interrupt, input)"
+            depends on BTR_BOARD_V030
             default 23
 
         config BTR_POWER_HOLD_GPIO
@@ -40,7 +62,7 @@ menu "BT Audio Receiver"
             default 15
 
         config BTR_PWR_BTN_GPIO
-            int "Power button sense (high = pressed, external divider)"
+            int "Power button sense (external divider; ADC1 pin on v0.3.0)"
             default 34
 
         config BTR_BT_BTN_GPIO
@@ -52,13 +74,14 @@ menu "BT Audio Receiver"
             default 14
 
         config BTR_BAT_ADC_GPIO
-            int "Battery sense (1/2 divider, must be an ADC1 pin)"
+            int "Battery / VSYS sense (1/2 divider, must be an ADC1 pin)"
             default 35
 
     endmenu
 
     choice BTR_DAC
         prompt "DAC"
+        depends on BTR_BOARD_V020
         default BTR_DAC_PT8211
 
         config BTR_DAC_PT8211
@@ -75,7 +98,7 @@ menu "BT Audio Receiver"
         bool "Hardware test: play a test tone instead of Bluetooth audio"
         default n
         help
-            Checks DAC -> LM4881 -> jack. Left gets 1 kHz, right 500 Hz (tells
+            Checks DAC -> amp -> jack. Left gets 1 kHz, right 500 Hz (tells
             L/R apart). Bluetooth still runs and connects, but its audio is ignored.
 
     config BTR_SWAP_LR
@@ -101,10 +124,27 @@ menu "BT Audio Receiver"
         int "Power off after this long without a connection (min, 0 = never)"
         default 10
 
+    config BTR_PWR_BTN_MV
+        int "Power button threshold on GPIO34 (mV)"
+        depends on BTR_BOARD_V030
+        default 1500
+        help
+            GPIO34 sees VSYS * 100k / 156k while the button is pressed: 2.05 V at a
+            3.2 V battery, ~3.1 V on USB, 0 V released.
+
+    config BTR_USB_MV
+        int "VSYS above this means USB power (mV)"
+        depends on BTR_BOARD_V030
+        default 4400
+        help
+            On USB, VSYS is VBUS minus a Schottky drop (4.6-4.9 V) and says
+            nothing about the cell. No low-battery warning or power-off then.
+
     config BTR_AMP_OFF_DELAY_MS
         int "Keep the amp on this long after audio stops (ms)"
         default 5000
         help
-            Avoids shutdown/startup clicks on short pauses.
+            Avoids shutdown/startup clicks on short pauses. On the TAD5142 the
+            "amp" is the I2S clock: it is stopped and the chip goes to sleep.
 
 endmenu

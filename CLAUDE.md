@@ -62,7 +62,8 @@ K="/c/Program Files/KiCad/10.0/bin/kicad-cli.exe"
   (`I2S_STD_MSB_SLOT_DEFAULT_CONFIG`).
   It takes the right channel in the first slot (WS low), so `process()` in `audio.c`
   writes R first (verified on hardware). `slot_cfg.ws_pol` has no effect on the ESP32.
-- BR/EDR TX power is capped at -6 dBm in `bt_init` (slightly less buzz). Temporary;
+- BR/EDR TX power is capped at -6 dBm in `bt_init` on the v0.2.0 build only (slightly
+  less buzz there); v0.3.0 uses the default TX power.
   remove once the hardware fix (v0.3.0) works.
 - Flash via the Downloader with the board off (the Downloader's 3V3 feeds the rail).
 
@@ -76,7 +77,11 @@ distortion at low iPhone volume (PT8211). A controlled test (2026-11-14) showed 
 enters through the LM4881 stage: a UDA1334A module on the same 3V3/I2S was clean into
 earphones directly and buzzed through the LM4881. v0.3.0 replaces both chips with a
 TAD5142 (pin-controlled DAC + pseudo-differential headphone driver: 32-bit slots only, no
-EN pin, jack sleeve = OUT1M at 1.65 V, not GND); its firmware support is not done yet.
+EN pin, jack sleeve = OUT1M at 1.65 V, not GND). Firmware selects the board with
+`CONFIG_BTR_BOARD_V030` (default) / `CONFIG_BTR_BOARD_V020`. On 2026-11-30 a v0.3.0
+board played music with no buzz, powered from the Downloader, the LiPo or USB. That board
+has no LP5907 (U5) and JP1 closed, so VDDA comes from the shared 3V3 (RT9080); the rest
+of `docs/v0.3.0_plan.md` 5.5 is still open.
 v0.3.0 i2s-power also drops the TP4056 module for an MCP73831 charger with a P-MOS power
 path (USB-C, header VDD = VSYS: 4.6–4.9 V on USB). Main board R9 becomes 56k, so GPIO34
 (power button) must be read with the ADC (~1.5 V threshold), and GPIO35 reads VSYS, not
