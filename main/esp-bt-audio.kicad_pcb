@@ -144,7 +144,7 @@
 				)
 			)
 		)
-		(property "Value" "100u"
+		(property "Value" "100uF"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "41550018-f168-4d26-9027-22207fd8f092")
@@ -972,7 +972,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "1165ff20-ca76-4864-af71-3632e96f0a6b")
@@ -1601,7 +1601,7 @@
 				)
 			)
 		)
-		(property "Value" "10u"
+		(property "Value" "10uF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "1aee040a-16e6-4e39-aae8-2d9486a72aa4")
@@ -2271,7 +2271,7 @@
 				)
 			)
 		)
-		(property "Value" "100u"
+		(property "Value" "100uF"
 			(at 0 1.85 0)
 			(layer "F.Fab")
 			(uuid "9c97c7e3-0538-407f-9273-bf7ec999d030")
@@ -2316,7 +2316,7 @@
 				)
 			)
 		)
-		(property ki_fp_filters "CP_*")
+		(property ki_fp_filters "C_*")
 		(path "/ad74ce2c-d2b0-435a-8e1c-d9194774f6fe")
 		(sheetname "/")
 		(sheetfile "esp-bt-audio.kicad_sch")
@@ -2915,7 +2915,7 @@
 				)
 			)
 		)
-		(property "Value" "22k"
+		(property "Value" "56k"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "8a79f69c-3c03-4c3c-b8ed-0c42ad6b8efd")
@@ -2937,7 +2937,7 @@
 				)
 			)
 		)
-		(property "Description" "Resistor"
+		(property "Description" ""
 			(at 0 0 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2948,14 +2948,14 @@
 				)
 			)
 		)
-		(property "LCSC" "C31850"
+		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
 			(at 0 0 0)
 			(layer "F.SilkS")
 			(hide yes)
 			(uuid "5686c0ea-86ae-4b29-9fb8-027c1e8bc94f")
 			(effects
 				(font
-					(size 1.27 1.27)
+					(size 1 1)
 					(thickness 0.15)
 				)
 			)
@@ -2964,12 +2964,6 @@
 		(path "/2ee48383-2370-4878-a24c-93898b07a86e")
 		(sheetname "/")
 		(sheetfile "esp-bt-audio.kicad_sch")
-		(units
-			(unit
-				(name "A")
-				(pins "1" "2")
-			)
-		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3401,7 +3395,7 @@
 				)
 			)
 		)
-		(property "Value" "100n"
+		(property "Value" "100nF"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "440afc13-6aec-49fa-8e11-d3fc1144b01a")
@@ -4442,6 +4436,12 @@
 		(path "/5875548a-9d90-48d6-bb9b-9c7eb15d2b5d")
 		(sheetname "/")
 		(sheetfile "esp-bt-audio.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "3" "4" "5" "6" "1")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4740,7 +4740,7 @@
 				)
 			)
 		)
-		(property "Value" "1u"
+		(property "Value" "1uF"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "c3d95610-1ae3-47e6-896b-f72ef8e3b6df")
@@ -5005,6 +5005,32 @@
 			(layer "F.Fab")
 			(uuid "72726a87-9a0d-4b59-bba5-0c1c1b54ba3f")
 		)
+		(fp_text user "WS (FSYNC)"
+			(at -27.94 1.778 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "0c2150eb-c031-4b9c-b0d6-017e4fb6d9d7")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
+		(fp_text user "MCLK (GPO)"
+			(at -27.94 6.858 90)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "5908d3ed-f9da-4546-81d0-d367e97f982f")
+			(effects
+				(font
+					(size 0.5 0.5)
+					(thickness 0.1)
+				)
+				(justify left bottom)
+			)
+		)
 		(fp_text user "MUTE"
 			(at -27.178 8.89 90)
 			(unlocked yes)
@@ -5057,37 +5083,11 @@
 				(justify left bottom)
 			)
 		)
-		(fp_text user "WS"
-			(at -27.15 0.762 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "0c2150eb-c031-4b9c-b0d6-017e4fb6d9d7")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
-				)
-				(justify left bottom)
-			)
-		)
 		(fp_text user "DIN"
 			(at -27.15 3.302 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "2e0c4fb4-7ba1-409d-adcb-a3cf3b17acac")
-			(effects
-				(font
-					(size 0.5 0.5)
-					(thickness 0.1)
-				)
-				(justify left bottom)
-			)
-		)
-		(fp_text user "MCLK"
-			(at -27.13 5.93 90)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "5908d3ed-f9da-4546-81d0-d367e97f982f")
 			(effects
 				(font
 					(size 0.5 0.5)
@@ -5277,28 +5277,28 @@
 		(pad "" np_thru_hole circle
 			(at -25.4 -12.7)
 			(size 2 2)
-			(drill 2.7)
+			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "ae17340e-7c89-43a4-a051-0dfa51be618a")
 		)
 		(pad "" np_thru_hole circle
 			(at -25.4 12.7)
 			(size 2 2)
-			(drill 2.7)
+			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "95505d93-530b-46ba-988e-df16e20a17a0")
 		)
 		(pad "" np_thru_hole circle
 			(at 25.4 -12.7)
 			(size 2 2)
-			(drill 2.7)
+			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "a792e253-2ec9-4d0f-be61-f2523f427b23")
 		)
 		(pad "" np_thru_hole circle
 			(at 25.4 12.7)
 			(size 2 2)
-			(drill 2.7)
+			(drill 3.2)
 			(layers "*.Cu" "*.Mask")
 			(uuid "9c141405-934d-4bb2-90b4-a24ee749d9cd")
 		)

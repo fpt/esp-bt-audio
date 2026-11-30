@@ -77,6 +77,10 @@ enters through the LM4881 stage: a UDA1334A module on the same 3V3/I2S was clean
 earphones directly and buzzed through the LM4881. v0.3.0 replaces both chips with a
 TAD5142 (pin-controlled DAC + pseudo-differential headphone driver: 32-bit slots only, no
 EN pin, jack sleeve = OUT1M at 1.65 V, not GND); its firmware support is not done yet.
+v0.3.0 i2s-power also drops the TP4056 module for an MCP73831 charger with a P-MOS power
+path (USB-C, header VDD = VSYS: 4.6–4.9 V on USB). Main board R9 becomes 56k, so GPIO34
+(power button) must be read with the ADC (~1.5 V threshold), and GPIO35 reads VSYS, not
+the cell, on USB. The hardware notes above describe v0.2.0.
 See `docs/v0.2.0_conclusion.md` and `docs/v0.3.0_plan.md`. The v0.1.0 bare
 PCBs (hand assembly) are untested; their GPIOs are the same, only the i2s-power header
 pin order differs. Open questions: WS2812B-V6 colour order, battery ADC accuracy, LM4881
