@@ -553,6 +553,14 @@
       {
         "netclass": "VDD",
         "pattern": "V*"
+      },
+      {
+        "netclass": "VDD",
+        "pattern": "/BAT*"
+      },
+      {
+        "netclass": "Default",
+        "pattern": ""
       }
     ]
   },

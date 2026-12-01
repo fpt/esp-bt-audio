@@ -7220,6 +7220,17 @@
 		)
 		(uuid "a89072a7-50de-4e8d-bf9b-58bed4fbea06")
 	)
+	(text "J4: JST PH vertical (micro:bit box). Pin 1 = + (check)"
+		(exclude_from_sim no)
+		(at 137.16 76.2 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bffa1968-4463-421f-8c17-1d6144f585f2")
+	)
 	(text "Sleeve = OUT1M (1.65 V), never GND"
 		(exclude_from_sim no)
 		(at 360.68 214.63 0)
@@ -7241,6 +7252,17 @@
 			(justify left bottom)
 		)
 		(uuid "c623d93b-b550-4821-a806-0aa514f6a472")
+	)
+	(text "Holes also take soldered leads / test power"
+		(exclude_from_sim no)
+		(at 137.16 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "da993464-68de-4cb5-b5bf-8d0f4a81825f")
 	)
 	(text "100nF next to each LED"
 		(exclude_from_sim no)
@@ -9769,6 +9791,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 243.84 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f63dd64c-2212-4767-926f-2ef1f091889e")
 		)
@@ -10898,6 +10931,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C45783"
+			(at 182.88 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "bcf2057d-582d-455f-a778-e5b6cabce495")
 		)
@@ -11141,6 +11185,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 180.34 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 180.34 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -11594,6 +11649,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C42464114"
+			(at 77.47 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "8"
 			(uuid "5bb70811-4116-4aeb-9763-4641f886e24c")
 		)
@@ -11799,6 +11865,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 254 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C25811"
 			(at 254 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -13811,6 +13888,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1598"
+			(at 262.89 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "77d1b1f5-f245-4665-b441-ad7a4711850b")
 		)
@@ -13974,6 +14062,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 152.4 162.56 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C31850"
 			(at 152.4 162.56 0)
 			(hide yes)
 			(show_name no)
@@ -14318,6 +14417,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 172.72 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C21189"
 			(at 172.72 100.33 0)
 			(hide yes)
 			(show_name no)
@@ -15115,6 +15225,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 271.78 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C45783"
 			(at 271.78 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -17955,6 +18076,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 254 38.1 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23263"
 			(at 254 38.1 0)
 			(hide yes)
 			(show_name no)
@@ -21020,28 +21152,6 @@
 				)
 			)
 		)
-	)
-	(text "J4: JST PH vertical (micro:bit box). Pin 1 = + (check)"
-		(exclude_from_sim no)
-		(at 137.16 76.2 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "bffa1968-4463-421f-8c17-1d6144f585f2")
-	)
-	(text "Holes also take soldered leads / test power"
-		(exclude_from_sim no)
-		(at 137.16 80.01 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "da993464-68de-4cb5-b5bf-8d0f4a81825f")
 	)
 	(sheet_instances
 		(path "/"
