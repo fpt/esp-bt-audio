@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "i2s-power.kicad_pro",
+    "filename": "devkitc-tad.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -692,8 +692,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "i2s-power.kicad_sch",
-        "name": "i2s-power",
+        "filename": "devkitc-tad.kicad_sch",
+        "name": "devkitc-tad",
         "uuid": "d81566a3-7efd-4872-99ce-e846bc969601"
       }
     ],
@@ -703,7 +703,7 @@
   "sheets": [
     [
       "d81566a3-7efd-4872-99ce-e846bc969601",
-      "i2s-power"
+      "devkitc-tad"
     ]
   ],
   "text_variables": {},
