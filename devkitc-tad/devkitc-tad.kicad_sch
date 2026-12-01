@@ -7165,17 +7165,6 @@
 		)
 		(uuid "4d18fbcd-bc96-499c-a587-25be180ff2ee")
 	)
-	(text "WS2812B-V6 x5: status + level meter (9)"
-		(exclude_from_sim no)
-		(at 312.42 15.24 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "70a4aa5d-ba26-47bc-8d42-0afef738e993")
-	)
 	(text "Q1: P-MOS fully on at 2.0 V, part TBD (7.5)"
 		(exclude_from_sim no)
 		(at 137.16 72.39 0)
@@ -7263,17 +7252,6 @@
 			(justify left bottom)
 		)
 		(uuid "da993464-68de-4cb5-b5bf-8d0f4a81825f")
-	)
-	(text "100nF next to each LED"
-		(exclude_from_sim no)
-		(at 360.68 93.98 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e9f32bab-1766-404f-8f87-47f437921723")
 	)
 	(text "FB: 0.595 V x (1 + 910k/200k) = 3.30 V; 180pF feed-forward"
 		(exclude_from_sim no)
@@ -7375,10 +7353,6 @@
 		(uuid "32e84951-7773-4a36-8e15-a29047887fa0")
 	)
 	(no_connect
-		(at 88.9 53.34)
-		(uuid "353ac663-8ae0-4902-a5a4-4aba7ef8b78a")
-	)
-	(no_connect
 		(at 88.9 35.56)
 		(uuid "465199ec-f8ac-4231-83d8-7af6a107d600")
 	)
@@ -7393,10 +7367,6 @@
 	(no_connect
 		(at 88.9 68.58)
 		(uuid "4eee51af-ae92-4abc-814d-61bffada2224")
-	)
-	(no_connect
-		(at 88.9 43.18)
-		(uuid "61f0afc0-bbcd-4707-b7f9-a1f91e0c6510")
 	)
 	(no_connect
 		(at 88.9 63.5)
@@ -7427,10 +7397,6 @@
 		(uuid "9a19e3a1-9cca-4b66-ae30-ca954fca8c65")
 	)
 	(no_connect
-		(at 88.9 40.64)
-		(uuid "a2d6955a-d4cd-4725-86ca-ae663ec79ca9")
-	)
-	(no_connect
 		(at 58.42 40.64)
 		(uuid "a65bb82a-4323-47db-b610-84078c0cc50c")
 	)
@@ -7453,10 +7419,6 @@
 	(no_connect
 		(at 88.9 48.26)
 		(uuid "e4720437-bf8f-435a-89e0-9eef3a53922f")
-	)
-	(no_connect
-		(at 393.7 68.58)
-		(uuid "ecc4b53a-2666-4c24-a039-4e8cc9ff8d71")
 	)
 	(no_connect
 		(at 88.9 50.8)
@@ -7511,16 +7473,6 @@
 			(type default)
 		)
 		(uuid "07376b05-232f-4e9b-98eb-1f9f3b6ecef2")
-	)
-	(wire
-		(pts
-			(xy 386.08 40.64) (xy 386.08 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "07b41116-350a-49ba-bec4-651a170045e1")
 	)
 	(wire
 		(pts
@@ -7604,16 +7556,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 60.96) (xy 386.08 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1a93eec1-d228-4d7f-9a34-1927ee4e9a5c")
-	)
-	(wire
-		(pts
 			(xy 95.25 114.3) (xy 85.09 114.3)
 		)
 		(stroke
@@ -7651,16 +7593,6 @@
 			(type default)
 		)
 		(uuid "2092d29e-a02c-409d-bd63-1c0994eb5ec3")
-	)
-	(wire
-		(pts
-			(xy 347.98 104.14) (xy 350.52 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "20edd953-cb70-436e-a2b5-64a4f80cce5e")
 	)
 	(wire
 		(pts
@@ -7804,26 +7736,6 @@
 	)
 	(wire
 		(pts
-			(xy 386.08 25.4) (xy 386.08 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "355f151f-6a74-4c4c-a336-d6d35539cc4b")
-	)
-	(wire
-		(pts
-			(xy 340.36 60.96) (xy 340.36 58.42)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "35d38c93-8f35-4790-8c06-f322dacfee1a")
-	)
-	(wire
-		(pts
 			(xy 58.42 35.56) (xy 53.34 35.56)
 		)
 		(stroke
@@ -7831,16 +7743,6 @@
 			(type default)
 		)
 		(uuid "35f939ff-1eaf-4687-b642-732731ee6215")
-	)
-	(wire
-		(pts
-			(xy 347.98 68.58) (xy 350.52 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "38691aaf-efbc-4ed3-b570-ad953a6807de")
 	)
 	(wire
 		(pts
@@ -8064,16 +7966,6 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 25.4) (xy 340.36 22.86)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "75ca8e90-f08b-48db-99bf-f10827f9e64f")
-	)
-	(wire
-		(pts
 			(xy 62.23 160.02) (xy 57.15 160.02)
 		)
 		(stroke
@@ -8194,16 +8086,6 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 40.64) (xy 340.36 43.18)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8db4eb2e-efe6-4e3d-8fe6-de4af91b15b4")
-	)
-	(wire
-		(pts
 			(xy 81.28 95.25) (xy 81.28 124.46)
 		)
 		(stroke
@@ -8211,16 +8093,6 @@
 			(type default)
 		)
 		(uuid "8f9cf5ca-1ed9-4df9-b927-931953440dfc")
-	)
-	(wire
-		(pts
-			(xy 332.74 104.14) (xy 330.2 104.14)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "910a575a-d855-468e-bb80-8a238db9e0fe")
 	)
 	(wire
 		(pts
@@ -8244,16 +8116,6 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 96.52) (xy 340.36 93.98)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9461846e-d120-4a51-8332-27a2fe24eacc")
-	)
-	(wire
-		(pts
 			(xy 62.23 147.32) (xy 59.69 147.32)
 		)
 		(stroke
@@ -8261,16 +8123,6 @@
 			(type default)
 		)
 		(uuid "95634c40-cbc5-4ee0-9993-687fa29ae5d2")
-	)
-	(wire
-		(pts
-			(xy 340.36 111.76) (xy 340.36 114.3)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "98e76c7e-9c59-400d-b9c5-7eb20dc2f25c")
 	)
 	(wire
 		(pts
@@ -8294,16 +8146,6 @@
 	)
 	(wire
 		(pts
-			(xy 347.98 33.02) (xy 350.52 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a187ab85-c3f1-4585-a93e-2cc38ac84ed5")
-	)
-	(wire
-		(pts
 			(xy 370.84 152.4) (xy 368.3 152.4)
 		)
 		(stroke
@@ -8311,16 +8153,6 @@
 			(type default)
 		)
 		(uuid "a6c818ff-9d5f-4699-b7eb-e42329ac0062")
-	)
-	(wire
-		(pts
-			(xy 393.7 33.02) (xy 396.24 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a7d753ef-1a11-4ef2-bf39-eadccaac0d3e")
 	)
 	(wire
 		(pts
@@ -8454,16 +8286,6 @@
 	)
 	(wire
 		(pts
-			(xy 378.46 68.58) (xy 375.92 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7485e3a-fa89-45ab-bf80-18e616e9761d")
-	)
-	(wire
-		(pts
 			(xy 39.37 154.94) (xy 54.61 154.94)
 		)
 		(stroke
@@ -8491,16 +8313,6 @@
 			(type default)
 		)
 		(uuid "cb7108eb-dbff-47cf-9997-e2f602d72c5f")
-	)
-	(wire
-		(pts
-			(xy 378.46 33.02) (xy 375.92 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d186f018-a077-422f-a2fb-06ee1c90d715")
 	)
 	(wire
 		(pts
@@ -8534,16 +8346,6 @@
 	)
 	(wire
 		(pts
-			(xy 340.36 76.2) (xy 340.36 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d9317827-a811-48c5-bcde-f0d4015535c4")
-	)
-	(wire
-		(pts
 			(xy 59.69 147.32) (xy 59.69 149.86)
 		)
 		(stroke
@@ -8554,16 +8356,6 @@
 	)
 	(wire
 		(pts
-			(xy 332.74 68.58) (xy 330.2 68.58)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e298abb8-80b2-42d8-b8a3-d25907130def")
-	)
-	(wire
-		(pts
 			(xy 251.46 132.08) (xy 248.92 132.08)
 		)
 		(stroke
@@ -8571,16 +8363,6 @@
 			(type default)
 		)
 		(uuid "e3b5e90d-d914-4dcf-8e4f-0217988512ef")
-	)
-	(wire
-		(pts
-			(xy 386.08 76.2) (xy 386.08 78.74)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e51a0bf7-179a-4c3d-89fa-a3b10c4b7e16")
 	)
 	(wire
 		(pts
@@ -8671,16 +8453,6 @@
 			(type default)
 		)
 		(uuid "fa68007f-ac02-4b6d-b760-ce03585f25d2")
-	)
-	(wire
-		(pts
-			(xy 332.74 33.02) (xy 330.2 33.02)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fc8b82c0-907e-4c83-8be6-11c73a95be62")
 	)
 	(label "OUT1M"
 		(at 322.58 162.56 180)
@@ -8802,16 +8574,6 @@
 		)
 		(uuid "36f6a4d4-4925-4c3a-8bee-333ba7088483")
 	)
-	(label "LED_DIN3"
-		(at 350.52 68.58 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "3779dad6-9e0c-4f0e-a92b-f914f2dd4cfb")
-	)
 	(label "FSYNC"
 		(at 53.34 43.18 180)
 		(effects
@@ -8841,16 +8603,6 @@
 			(justify right bottom)
 		)
 		(uuid "3c3c1392-3f46-47f5-8d14-722b80d4087d")
-	)
-	(label "LED_DIN5"
-		(at 375.92 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "3ccb6087-9f02-4cd9-bd77-dfabf855b6d0")
 	)
 	(label "BCLK"
 		(at 39.37 134.62 0)
@@ -8882,16 +8634,6 @@
 		)
 		(uuid "47678ac0-e4c1-4f61-b152-28dbed388969")
 	)
-	(label "LED_DIN5"
-		(at 396.24 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "4b330b2a-f70a-4c22-8b5b-a45268f1aa21")
-	)
 	(label "DREG"
 		(at 264.16 104.14 270)
 		(effects
@@ -8912,16 +8654,6 @@
 		)
 		(uuid "4d145cf7-2cc6-43fc-83bb-d6394d8fb8bc")
 	)
-	(label "LED_DIN4"
-		(at 375.92 33.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "4d5d8c48-8509-48a3-8793-847ede8c98db")
-	)
 	(label "FB"
 		(at 240.03 58.42 0)
 		(effects
@@ -8931,26 +8663,6 @@
 			(justify left bottom)
 		)
 		(uuid "4f1fdae8-5f47-4f8e-90a7-5832cb3eb822")
-	)
-	(label "LED_DIN1"
-		(at 317.5 36.83 270)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "50c0997a-0c2b-4787-a59c-6bd1b7180d80")
-	)
-	(label "LED_DIN3"
-		(at 330.2 104.14 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "518e012d-8600-43bb-a220-9151b16bc94f")
 	)
 	(label "VDDA_F"
 		(at 172.72 96.52 90)
@@ -9022,7 +8734,7 @@
 		)
 		(uuid "6664cf33-07c1-4c2d-bd18-58ec6589be7d")
 	)
-	(label "RGB_LED"
+	(label "LED_A"
 		(at 53.34 50.8 180)
 		(effects
 			(font
@@ -9041,26 +8753,6 @@
 			(justify left bottom)
 		)
 		(uuid "6c9a45fe-cd89-47ff-8898-7992de917888")
-	)
-	(label "LED_DIN1"
-		(at 330.2 33.02 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "6f2da53b-0c3c-4349-bc54-d638115fb118")
-	)
-	(label "LED_DIN2"
-		(at 350.52 33.02 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "72c3ea82-024a-4845-8a65-314950ed388d")
 	)
 	(label "PWR_BTN"
 		(at 162.56 158.75 90)
@@ -9312,16 +9004,6 @@
 		)
 		(uuid "c34ff974-58cd-4abb-811d-8440ea890279")
 	)
-	(label "LED_DIN4"
-		(at 350.52 104.14 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "c61dabcc-6dfc-4452-9be6-00f9861b1609")
-	)
 	(label "FB"
 		(at 262.89 41.91 270)
 		(effects
@@ -9382,16 +9064,6 @@
 		)
 		(uuid "d93c3a98-12c0-4caf-addd-e54321fb2ca6")
 	)
-	(label "RGB_LED"
-		(at 317.5 29.21 90)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "e180642b-744a-4c7c-8e1e-876d59932d62")
-	)
 	(label "BAT_SENSE"
 		(at 205.74 166.37 270)
 		(effects
@@ -9401,16 +9073,6 @@
 			(justify right bottom)
 		)
 		(uuid "e8e0b5d1-8a2d-4a83-8724-7241f17e8df3")
-	)
-	(label "LED_DIN2"
-		(at 330.2 68.58 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "eaa30878-8726-4e7d-a180-fe05015fe825")
 	)
 	(label "FB"
 		(at 254 52.07 90)
@@ -10453,84 +10115,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 393.7 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "212cf3c4-6a97-4b59-9cba-0a0fc82be6fd")
-		(property "Reference" "#PWR78"
-			(at 393.7 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 393.7 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 393.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 393.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 393.7 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cc4a9952-d2ad-434b-ab66-6f7c9688670a")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR78")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 254 59.69 0)
 		(unit 1)
 		(body_style 1)
@@ -10709,162 +10293,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 386.08 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "26127971-cbd1-49ac-a479-c66089cc48de")
-		(property "Reference" "#PWR69"
-			(at 386.08 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 386.08 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 386.08 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 386.08 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "33e17fab-ff01-4d87-8cec-ee6322fb21a1")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR69")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 340.36 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "26a573fc-d9a1-477b-adde-77dcf4ba17a8")
-		(property "Reference" "#PWR64"
-			(at 340.36 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87a5ef5e-9caf-4dac-bd2b-8e01610f4e77")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR64")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:C")
 		(at 182.88 100.33 0)
 		(unit 1)
@@ -10952,177 +10380,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "C14")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 373.38 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "2f158fb4-354d-431e-9b1b-2036f434f4d3")
-		(property "Reference" "C17"
-			(at 374.015 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 374.015 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1113fbad-621f-40ea-a409-2c4d1980169a")
-		)
-		(pin "2"
-			(uuid "d4783d40-9c57-4f28-9ecb-6ef07c290e4f")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "C17")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 340.36 93.98 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "30531566-28e2-487a-820c-d96946cd3aa4")
-		(property "Reference" "#PWR65"
-			(at 340.36 97.79 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 340.36 90.424 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 340.36 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "16e1ffbf-50ee-45b4-b7dc-f504e1ab1a9d")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR65")
 					(unit 1)
 				)
 			)
@@ -11473,105 +10730,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B")
-		(at 340.36 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3336748e-dabe-4277-b27f-04428484c227")
-		(property "Reference" "D3"
-			(at 345.44 27.305 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "WS2812B-V6"
-			(at 341.63 38.735 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 340.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 340.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 340.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52917433"
-			(at 340.36 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e146d11e-9cbe-49ff-ad05-9b26c565f758")
-		)
-		(pin "2"
-			(uuid "63a2b044-5c0e-4a59-b9b6-daf6a6f162a3")
-		)
-		(pin "3"
-			(uuid "bd343a76-8d97-427c-a754-84275e685059")
-		)
-		(pin "4"
-			(uuid "5437ef0e-81c6-4050-9ebf-33df9c0db4db")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "D3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "MyLibrary:TI_TAD5142")
 		(at 77.47 147.32 0)
 		(unit 1)
@@ -11727,84 +10885,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "U2")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 340.36 58.42 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3600af1c-386e-4d6e-b6d5-a34930cdce13")
-		(property "Reference" "#PWR63"
-			(at 340.36 62.23 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 340.36 54.864 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 340.36 58.42 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "dbad634c-2ccc-420e-ac93-ac4c416880d6")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR63")
 					(unit 1)
 				)
 			)
@@ -12053,175 +11133,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR013")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 393.7 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3d750b52-4cdc-4c4b-b905-9b5654fbb4d5")
-		(property "Reference" "#PWR77"
-			(at 393.7 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 393.7 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 393.7 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 393.7 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 393.7 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5b619bce-734a-4d9b-b051-8d749d1be62b")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR77")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:R")
-		(at 317.5 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "3fda1591-11ff-48ed-8451-c71e05d0f2ff")
-		(property "Reference" "R13"
-			(at 319.532 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "220"
-			(at 317.5 33.02 90)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 317.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 317.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Resistor"
-			(at 317.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C22962"
-			(at 317.5 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cfb47b55-7392-449d-bc25-d3e8912cdf38")
-		)
-		(pin "2"
-			(uuid "290f9734-48af-4439-9a84-27441890cca6")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "R13")
 					(unit 1)
 				)
 			)
@@ -12986,84 +11897,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 363.22 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "58d54f3f-3f94-4b2a-a3aa-45610e9a937a")
-		(property "Reference" "#PWR71"
-			(at 363.22 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 363.22 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 363.22 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 363.22 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5cd8943a-0c43-4af4-b29b-35ac8d62cdf7")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR71")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:VDD")
 		(at 180.34 52.07 0)
 		(unit 1)
@@ -13136,105 +11969,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR28")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B")
-		(at 340.36 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "590c1e7c-762c-4f1a-8374-8fc015f2f333")
-		(property "Reference" "D5"
-			(at 345.44 98.425 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "WS2812B-V6"
-			(at 341.63 109.855 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 340.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 340.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 340.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52917433"
-			(at 340.36 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2e6e282f-39dc-4c7b-9e88-1c4ea430e038")
-		)
-		(pin "2"
-			(uuid "594c8fe2-19c1-4a55-97ed-6c797fc1bb88")
-		)
-		(pin "3"
-			(uuid "b57b5e25-3c3f-4b92-b7f8-c24a22f08207")
-		)
-		(pin "4"
-			(uuid "86145c03-be04-4a69-9dec-b40a941cfb08")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "D5")
 					(unit 1)
 				)
 			)
@@ -14688,162 +13422,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 373.38 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "75c516c1-c3c1-4969-99cf-f311c05a0d19")
-		(property "Reference" "#PWR73"
-			(at 373.38 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 373.38 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 373.38 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "cf876607-4316-4048-b451-4a025a306ef4")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR73")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 340.36 114.3 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "796b8def-40ec-4149-b743-9c578867784a")
-		(property "Reference" "#PWR66"
-			(at 340.36 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 118.11 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "f311fbd5-97fc-4042-bbe2-0f3205958aaf")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR66")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 205.74 76.2 0)
 		(unit 1)
@@ -15007,84 +13585,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR40")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 340.36 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7ef54666-b5c2-4e18-b367-2e7b58b064ff")
-		(property "Reference" "#PWR61"
-			(at 340.36 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 340.36 19.304 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 340.36 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e794a3c5-fdc0-4649-8e24-40f0da2e2f03")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR61")
 					(unit 1)
 				)
 			)
@@ -15418,255 +13918,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 386.08 22.86 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8648d867-c897-4fdf-b1f8-7e6975a9eda2")
-		(property "Reference" "#PWR67"
-			(at 386.08 26.67 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 386.08 19.304 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 386.08 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 386.08 22.86 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "38ccf7dd-abda-46c8-a5dd-cc294c2172f5")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR67")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 383.54 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8d493b58-c9c1-4b99-9291-76e5b4262948")
-		(property "Reference" "C18"
-			(at 384.175 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 384.175 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 383.54 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 383.54 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 383.54 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1f79e68a-495b-4448-8cbb-2f3b17152dd9")
-		)
-		(pin "2"
-			(uuid "2df65819-4a86-4d29-abfd-56e5920e709b")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "C18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 386.08 78.74 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8dab694c-eea3-4516-a95d-c179ca13692a")
-		(property "Reference" "#PWR70"
-			(at 386.08 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 386.08 82.55 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 386.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 386.08 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c6d2428c-db6a-4b3f-8e81-6bb93dd58f88")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR70")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:PWR_FLAG")
 		(at 198.12 100.33 180)
 		(unit 1)
@@ -15739,177 +13990,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#FLG1")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 403.86 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8e15f22d-5a32-48a0-af94-683ff4aade0a")
-		(property "Reference" "C20"
-			(at 404.495 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 404.495 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 403.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 403.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 403.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 403.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b93ff218-de64-4d38-a8b3-32d126685a71")
-		)
-		(pin "2"
-			(uuid "b0edc10a-cf5f-4f21-9dd2-62a5d709afef")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "C20")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 386.08 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "8f47ac78-e688-4be1-9e4d-5dccd4c37661")
-		(property "Reference" "#PWR68"
-			(at 386.08 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 386.08 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 386.08 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 386.08 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 386.08 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "eaa13172-0c6f-4e98-8ac2-624985851900")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR68")
 					(unit 1)
 				)
 			)
@@ -16001,99 +14081,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "R4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 393.7 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "95173b74-ddc7-4089-b5c1-7daefbac53f8")
-		(property "Reference" "C19"
-			(at 394.335 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 394.335 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 393.7 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 393.7 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 393.7 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 393.7 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "778728e3-efc0-4631-a80c-e280655f01a4")
-		)
-		(pin "2"
-			(uuid "c6396654-7bc7-4437-accd-5a38aa55eb84")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -16197,162 +14184,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "U3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+3V3")
-		(at 383.54 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "98408748-d77d-46a6-98cd-4897128838cb")
-		(property "Reference" "#PWR75"
-			(at 383.54 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 383.54 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 383.54 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "64d92177-f277-4392-97aa-c5086c4501fc")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR75")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 373.38 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "99566974-caaf-4821-8a20-c156d37bd718")
-		(property "Reference" "#PWR74"
-			(at 373.38 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 373.38 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 373.38 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 373.38 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 373.38 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b0eef6a8-aad6-4b65-b123-9c0b7be48bcd")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR74")
 					(unit 1)
 				)
 			)
@@ -16524,99 +14355,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR26")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Device:C")
-		(at 363.22 104.14 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a31d7ff6-23aa-4c0a-942c-9aef8dbe949e")
-		(property "Reference" "C16"
-			(at 363.855 101.6 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100nF"
-			(at 363.855 106.68 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 363.22 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Unpolarized capacitor"
-			(at 363.22 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C14663"
-			(at 363.22 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "1ec44a77-5f3c-484a-b506-38ec051086af")
-		)
-		(pin "2"
-			(uuid "55d6e15c-47ed-458d-8951-2caddae70df0")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "C16")
 					(unit 1)
 				)
 			)
@@ -17199,84 +14937,6 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 363.22 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b118b3a0-baec-42e1-b069-648fcf620982")
-		(property "Reference" "#PWR72"
-			(at 363.22 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 363.22 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 363.22 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 363.22 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 363.22 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d6d9409f-7b0c-45ac-a938-567b07f4022c")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR72")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
 		(at 52.07 119.38 0)
 		(unit 1)
 		(body_style 1)
@@ -17845,183 +15505,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 340.36 43.18 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc67b197-e9f0-42f6-bfc6-12cafb7e7703")
-		(property "Reference" "#PWR62"
-			(at 340.36 49.53 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 340.36 46.99 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 340.36 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 340.36 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 340.36 43.18 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "3d4563ef-dea9-4aec-9748-1269eaf2c679")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR62")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "LED:WS2812B")
-		(at 340.36 68.58 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "bc7c77f4-6114-4f0a-b346-432a67523c92")
-		(property "Reference" "D4"
-			(at 345.44 62.865 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "WS2812B-V6"
-			(at 341.63 74.295 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52917433"
-			(at 340.36 68.58 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "daacf996-9401-4dbc-9e8e-cc1fd8ecc27e")
-		)
-		(pin "2"
-			(uuid "fc679837-3b0d-48da-9630-2b6ea6ca6ad9")
-		)
-		(pin "3"
-			(uuid "b0a47719-d410-41f5-8453-c00a9a3efe57")
-		)
-		(pin "4"
-			(uuid "5f68798a-c670-43b0-a551-5c69ee6156ed")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "D4")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "Device:R")
 		(at 254 38.1 0)
 		(unit 1)
@@ -18542,105 +16025,6 @@
 		)
 	)
 	(symbol
-		(lib_id "LED:WS2812B")
-		(at 386.08 33.02 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "ce55a196-a467-4314-a90e-2386bd13ded2")
-		(property "Reference" "D6"
-			(at 391.16 27.305 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right bottom)
-			)
-		)
-		(property "Value" "WS2812B-V6"
-			(at 387.35 38.735 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left top)
-			)
-		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 386.08 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 386.08 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 386.08 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C52917433"
-			(at 386.08 33.02 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "87a811c2-b43c-47a5-813c-d0a21d8dd8f5")
-		)
-		(pin "2"
-			(uuid "9b111819-0fd0-498d-b12e-b2c6fdc8639d")
-		)
-		(pin "3"
-			(uuid "ee3cf7eb-d580-483a-b8be-293841ddc158")
-		)
-		(pin "4"
-			(uuid "36fdfcb8-6bc1-434b-a3a0-810204c55e29")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "D6")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:+3V3")
 		(at 243.84 77.47 0)
 		(unit 1)
@@ -19109,84 +16493,6 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+3V3")
-		(at 403.86 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "d4f562b1-ce23-444f-8383-951b92997da5")
-		(property "Reference" "#PWR79"
-			(at 403.86 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3V3"
-			(at 403.86 96.774 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 403.86 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 403.86 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 403.86 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7e9d83c1-731c-46c8-95cd-3909075262e6")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR79")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "power:GND")
 		(at 53.34 55.88 270)
 		(unit 1)
@@ -19259,84 +16565,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR21")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 383.54 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "dafd01e8-5d1a-44bd-ae09-e8e41a1ee4f0")
-		(property "Reference" "#PWR76"
-			(at 383.54 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 383.54 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 383.54 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 383.54 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 383.54 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "36d421f6-ccbc-493f-b798-5d0317a00b00")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR76")
 					(unit 1)
 				)
 			)
@@ -19739,84 +16967,6 @@
 			(project "devkitc-tad"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "R12")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 403.86 107.95 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "e56e1b38-a54e-42c0-aaef-2c64153769b9")
-		(property "Reference" "#PWR80"
-			(at 403.86 114.3 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 403.86 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 403.86 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 403.86 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 403.86 107.95 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a444ecd5-3013-4e16-9a66-16a751e8b1a0")
-		)
-		(instances
-			(project "devkitc-tad"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR80")
 					(unit 1)
 				)
 			)
@@ -21054,9 +18204,69 @@
 			)
 		)
 	)
+	(wire
+		(pts
+			(xy 88.9 40.64) (xy 91.44 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "274cb04c-0156-4ddf-a797-6f2542ac9de8")
+	)
+	(label "LED_D"
+		(at 91.44 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32b094e9-fbbd-48aa-aca2-7d73a7cf763d")
+	)
+	(wire
+		(pts
+			(xy 88.9 43.18) (xy 91.44 43.18)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aeb7bb3a-d9a4-4890-85af-0f6e3ad0ea7d")
+	)
+	(label "LED_C"
+		(at 91.44 43.18 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8a5edf85-7d2d-4de8-895e-fb7aabd1c203")
+	)
+	(wire
+		(pts
+			(xy 88.9 53.34) (xy 91.44 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b31feb2a-5622-46da-b4a7-ef0cd5932228")
+	)
+	(label "LED_B"
+		(at 91.44 53.34 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "32a03447-b3c6-4fe2-a079-59ebe6a3e4a1")
+	)
 	(symbol
-		(lib_id "LED:WS2812B")
-		(at 386.08 68.58 0)
+		(lib_id "Device:R")
+		(at 299.72 30.48 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -21065,31 +18275,29 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "ff7c1180-4cbd-4572-b8f1-a0c07feb777f")
-		(property "Reference" "D7"
-			(at 391.16 62.865 0)
+		(uuid "87195f52-0e66-4f9e-bb96-6aaef8e2025f")
+		(property "Reference" "R13"
+			(at 299.72 28.448 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify right bottom)
 			)
 		)
-		(property "Value" "WS2812B-V6"
-			(at 387.35 74.295 0)
+		(property "Value" "220"
+			(at 299.72 30.48 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left top)
 			)
 		)
-		(property "Footprint" "LED_SMD:LED_WS2812B_PLCC4_5.0x5.0mm_P3.2mm"
-			(at 386.08 68.58 0)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 299.72 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21099,8 +18307,8 @@
 				)
 			)
 		)
-		(property "Datasheet" "https://cdn-shop.adafruit.com/datasheets/WS2812B.pdf"
-			(at 386.08 68.58 0)
+		(property "Datasheet" ""
+			(at 299.72 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21110,8 +18318,8 @@
 				)
 			)
 		)
-		(property "Description" "RGB LED with integrated controller"
-			(at 386.08 68.58 0)
+		(property "Description" "Resistor"
+			(at 299.72 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21121,8 +18329,8 @@
 				)
 			)
 		)
-		(property "LCSC" "C52917433"
-			(at 386.08 68.58 0)
+		(property "LCSC" "C22962"
+			(at 299.72 30.48 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -21133,16 +18341,1029 @@
 			)
 		)
 		(pin "1"
-			(uuid "4c1f062f-6bd4-4049-8aff-8a4bd5577e24")
+			(uuid "082b3b15-7ce1-4935-af17-06a9108557dd")
 		)
 		(pin "2"
-			(uuid "c129fddf-1efe-402e-b0b0-bc01050568ec")
+			(uuid "78fef9ad-df55-45cd-ac7d-f27ea9e715ec")
 		)
-		(pin "3"
-			(uuid "6440acbe-0e2a-45c0-91fa-64c8b4113e86")
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R13")
+					(unit 1)
+				)
+			)
 		)
-		(pin "4"
-			(uuid "9dcaa22d-4706-4b25-b496-44120ebf56c2")
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 309.88 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c50aae21-60e1-4a81-b408-d5bead78ea77")
+		(property "Reference" "D3"
+			(at 309.88 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 309.88 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 309.88 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 309.88 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 309.88 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "86b3eebd-60a6-4786-b112-d6b7bf343b46")
+		)
+		(pin "2"
+			(uuid "9c76cf0a-70db-4013-b6f9-8a79f19ae24c")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D3")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 303.53 30.48) (xy 306.07 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "941349c7-a823-4b1a-bed2-762aae2ad824")
+	)
+	(wire
+		(pts
+			(xy 295.91 30.48) (xy 293.37 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db0fc4b8-1db6-42ea-959f-6d5ddcb00270")
+	)
+	(label "LED_A"
+		(at 293.37 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "268475ab-e245-46bc-a082-bbbbe02b1df0")
+	)
+	(wire
+		(pts
+			(xy 313.69 30.48) (xy 316.23 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "12330bc0-a58e-41d8-81a9-51f8cc7a00b5")
+	)
+	(label "LED_B"
+		(at 316.23 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "7b29ed05-c29f-4873-9258-916f508f14cc")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 337.82 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "0198cd29-174b-4a73-9df1-10b5b5361012")
+		(property "Reference" "R14"
+			(at 337.82 28.448 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 337.82 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 337.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 337.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 337.82 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "fb6065fa-d38a-40fb-a9e4-4b26657b1bf8")
+		)
+		(pin "2"
+			(uuid "94741aef-9d3b-4b2d-914e-f635356fe3ee")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 347.98 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "6075eaac-ae68-4ecd-aa31-2086b3e0dde3")
+		(property "Reference" "D4"
+			(at 347.98 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 347.98 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 347.98 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 347.98 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 347.98 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "51125d7b-2dfa-4f8a-bbff-c70faed2182b")
+		)
+		(pin "2"
+			(uuid "a35bdaaf-04b3-4d77-b85d-996d852217ef")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 341.63 30.48) (xy 344.17 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0bebec83-b8b1-4af8-a070-0e27fc3b681e")
+	)
+	(wire
+		(pts
+			(xy 334.01 30.48) (xy 331.47 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2131512b-4792-48e1-b23e-20ee4c6244b4")
+	)
+	(label "LED_A"
+		(at 331.47 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1619be8d-ce3d-4730-8b5e-0482e3b53f07")
+	)
+	(wire
+		(pts
+			(xy 351.79 30.48) (xy 354.33 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "894f29af-6daa-4bcb-bcc6-9b37b1bbef1d")
+	)
+	(label "LED_C"
+		(at 354.33 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "710e4a73-13e9-4aab-96da-88140819132a")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.92 30.48 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "39635ba2-c4e3-46a1-94f3-92e3d993411f")
+		(property "Reference" "R15"
+			(at 375.92 28.448 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 375.92 30.48 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 375.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 375.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 375.92 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9705200b-45ef-4002-a51e-039dcb9491ae")
+		)
+		(pin "2"
+			(uuid "517f8d1e-3566-4384-b388-1ed925cda3cf")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 386.08 30.48 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "64b929b6-f3ac-410f-a73b-9aa2acd2ebbf")
+		(property "Reference" "D5"
+			(at 386.08 33.02 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Red"
+			(at 386.08 27.94 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 386.08 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 386.08 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 386.08 30.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "26d274b7-7655-4e2a-8dc2-aa96fed70bd6")
+		)
+		(pin "2"
+			(uuid "8009eb84-ba75-4f6a-9e88-fcbff904952c")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 379.73 30.48) (xy 382.27 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e8e45545-6b59-47c6-80d9-423211f10767")
+	)
+	(wire
+		(pts
+			(xy 372.11 30.48) (xy 369.57 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3d2d0738-6640-449b-8a14-8a6eae305d03")
+	)
+	(label "LED_A"
+		(at 369.57 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3c291e4b-c24b-45c7-b42c-d5f63370a5c3")
+	)
+	(wire
+		(pts
+			(xy 389.89 30.48) (xy 392.43 30.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d9384a48-0f0d-42a3-9ab5-cb45870f172f")
+	)
+	(label "LED_D"
+		(at 392.43 30.48 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "55743216-f28e-4337-bff5-46fb2491af20")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 299.72 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "c71e7b86-45e4-4b93-92d3-dd966e1be77a")
+		(property "Reference" "R16"
+			(at 299.72 48.768 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 299.72 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 299.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 299.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 299.72 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e232e366-d16b-4e0b-9f93-cd7ab2ecbc43")
+		)
+		(pin "2"
+			(uuid "7b2d1048-a374-4b0f-87c8-1aab0901e235")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 309.88 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b28d92fe-3e54-4c31-a41f-068b6f7a335f")
+		(property "Reference" "D6"
+			(at 309.88 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 309.88 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 309.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 309.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 309.88 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "ac84d421-f79d-494c-8a35-312aac41acc3")
+		)
+		(pin "2"
+			(uuid "053f24c3-99f2-416f-b031-307d371fc338")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 303.53 50.8) (xy 306.07 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1bc873c-66b9-4623-8c39-b26819a1bd57")
+	)
+	(wire
+		(pts
+			(xy 295.91 50.8) (xy 293.37 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eaa13323-a529-4a5a-8320-2e11d9089ecf")
+	)
+	(label "LED_B"
+		(at 293.37 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "a3c625bc-2aea-4ced-b19a-f6af904c8258")
+	)
+	(wire
+		(pts
+			(xy 313.69 50.8) (xy 316.23 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dee09eab-ea57-4eda-9c72-82c3ed5fa323")
+	)
+	(label "LED_A"
+		(at 316.23 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "bace3a16-f5da-42c5-b52b-daea6a0f9971")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 337.82 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "aeccb41d-ecf4-4625-bc2d-5b9016dced56")
+		(property "Reference" "R17"
+			(at 337.82 48.768 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 337.82 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 337.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 337.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 337.82 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "246f2474-b9ce-4682-b190-1926d6c6bb5b")
+		)
+		(pin "2"
+			(uuid "f370cf17-2f52-4313-9503-56a9889600a0")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 347.98 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "93aa78f9-f3b5-4e54-83a0-0b8754aeb413")
+		(property "Reference" "D7"
+			(at 347.98 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 347.98 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 347.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 347.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 347.98 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "faaae6b9-3785-47f6-abd4-170ea23eb349")
+		)
+		(pin "2"
+			(uuid "587b1656-d28c-4179-8d91-31903407333c")
 		)
 		(instances
 			(project "devkitc-tad"
@@ -21152,6 +19373,1691 @@
 				)
 			)
 		)
+	)
+	(wire
+		(pts
+			(xy 341.63 50.8) (xy 344.17 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "df35c3ce-7cf1-4009-bec6-34c84b67f07f")
+	)
+	(wire
+		(pts
+			(xy 334.01 50.8) (xy 331.47 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "478a755e-736c-4eae-a771-41d0e030d906")
+	)
+	(label "LED_B"
+		(at 331.47 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "49a142f2-deb1-4e6d-9986-f7d2fddbd809")
+	)
+	(wire
+		(pts
+			(xy 351.79 50.8) (xy 354.33 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afb4c6a1-137d-4d2b-a984-a9636d577a75")
+	)
+	(label "LED_C"
+		(at 354.33 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "302f8a1b-fad0-4e22-af27-bcc629175b03")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.92 50.8 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "218ffd04-81df-4e6e-a6d6-1d8b4d045b2d")
+		(property "Reference" "R18"
+			(at 375.92 48.768 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 375.92 50.8 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 375.92 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 375.92 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 375.92 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c7c3b2d4-814b-4b8b-a2de-c5e5a97e25d1")
+		)
+		(pin "2"
+			(uuid "1305144d-9073-4809-bae2-2c4898f898b6")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 386.08 50.8 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5155b4d9-505f-4d89-ba11-3db89a19743b")
+		(property "Reference" "D8"
+			(at 386.08 53.34 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Red"
+			(at 386.08 48.26 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 386.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 386.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 386.08 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "62cdf069-72c3-4e3a-8b3c-9d80b9ffefc4")
+		)
+		(pin "2"
+			(uuid "94eaf02b-a22e-4563-bb0d-63bd4b36d008")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 379.73 50.8) (xy 382.27 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d3dd6e8b-e78b-44f0-a4b7-e8cc35467d5c")
+	)
+	(wire
+		(pts
+			(xy 372.11 50.8) (xy 369.57 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c9dc7068-9c32-406c-88d3-383a7a313cc8")
+	)
+	(label "LED_B"
+		(at 369.57 50.8 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "73e6778e-af1b-4f26-b106-055d7f99fd26")
+	)
+	(wire
+		(pts
+			(xy 389.89 50.8) (xy 392.43 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bbccdf32-036b-44c6-b234-8e7b4eb8c28f")
+	)
+	(label "LED_D"
+		(at 392.43 50.8 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "92d7913f-798a-4c0c-8d1b-807e317bf5a2")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 299.72 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "589d855b-6432-4d53-9449-4fceedd61a5d")
+		(property "Reference" "R19"
+			(at 299.72 69.088 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 299.72 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 299.72 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 299.72 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 299.72 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0e194526-4a99-4df6-b2f6-4bc9814b6895")
+		)
+		(pin "2"
+			(uuid "386b337d-eafb-42ef-a3d4-4e63af51e205")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 309.88 71.12 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "2fc6cb7e-f869-402a-8e47-e7f444ca7719")
+		(property "Reference" "D9"
+			(at 309.88 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 309.88 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 309.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 309.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 309.88 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5ef9e583-b18f-42b5-af3a-0917859b4da6")
+		)
+		(pin "2"
+			(uuid "9b7b000a-bc3e-49ca-b7cc-b70899a8410a")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D9")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 303.53 71.12) (xy 306.07 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71f1dcea-1ade-41b3-982f-3c5a220965af")
+	)
+	(wire
+		(pts
+			(xy 295.91 71.12) (xy 293.37 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ebf171e5-6a49-4a91-bd09-97638cccc022")
+	)
+	(label "LED_C"
+		(at 293.37 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f4109b6-da4a-43af-9c84-186767a8b76e")
+	)
+	(wire
+		(pts
+			(xy 313.69 71.12) (xy 316.23 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "701b5747-fc27-482d-b806-b98dd74c3a71")
+	)
+	(label "LED_A"
+		(at 316.23 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "eda92d96-ae6d-4220-9466-27a4aa430994")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 337.82 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "8f125260-0e24-4962-8de8-fdc97f49eddb")
+		(property "Reference" "R20"
+			(at 337.82 69.088 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 337.82 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 337.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 337.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 337.82 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c6b07c96-7e73-429d-9682-b1788c5328ab")
+		)
+		(pin "2"
+			(uuid "bdc4971f-b219-496c-85ed-fe37478afb44")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R20")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 347.98 71.12 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "43458911-f71a-4d79-aa79-5d42fbbcfbf0")
+		(property "Reference" "D10"
+			(at 347.98 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 347.98 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 347.98 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 347.98 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 347.98 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "eb5f1883-2760-4912-9351-8cc4b34f061f")
+		)
+		(pin "2"
+			(uuid "b761900f-e7ed-49c5-b9fa-a76434eca82a")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D10")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 341.63 71.12) (xy 344.17 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9446a53d-4e6c-403e-8b08-386d03145719")
+	)
+	(wire
+		(pts
+			(xy 334.01 71.12) (xy 331.47 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "113d827b-057d-4d0a-8a34-75398ed2ef11")
+	)
+	(label "LED_C"
+		(at 331.47 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "421db5e3-ecda-405e-8f3f-6e0bf218f013")
+	)
+	(wire
+		(pts
+			(xy 351.79 71.12) (xy 354.33 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e75870a-c26b-4766-9f87-f718242a97c2")
+	)
+	(label "LED_B"
+		(at 354.33 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "30be3e0a-cdf1-463a-93b9-482aca43d41f")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.92 71.12 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "26b68690-6011-4a04-be99-99ce166f2f40")
+		(property "Reference" "R21"
+			(at 375.92 69.088 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 375.92 71.12 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 375.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 375.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 375.92 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d5c6c5da-d037-4067-8f53-79c444aff81e")
+		)
+		(pin "2"
+			(uuid "a0560796-68e8-4453-b5e2-85dd9590eb3b")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R21")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 386.08 71.12 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "554588f3-3c15-45c7-941b-dc1f10efb0fa")
+		(property "Reference" "D11"
+			(at 386.08 73.66 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Red"
+			(at 386.08 68.58 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 386.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 386.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 386.08 71.12 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a2d1b36e-2b4c-4287-9494-ac4262a7cec8")
+		)
+		(pin "2"
+			(uuid "f13a62de-2e12-46c9-b1e2-c10ab3a69d09")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D11")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 379.73 71.12) (xy 382.27 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "241aedc0-83bb-4ad6-8322-12efc9ad5fe7")
+	)
+	(wire
+		(pts
+			(xy 372.11 71.12) (xy 369.57 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "203df3f3-8345-4bf9-bafe-facd10b6d6d8")
+	)
+	(label "LED_C"
+		(at 369.57 71.12 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "67a8f77d-ee2e-475b-92f9-9cc69b1a9a91")
+	)
+	(wire
+		(pts
+			(xy 389.89 71.12) (xy 392.43 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "906dc577-9372-4668-b67c-3453efb85e2a")
+	)
+	(label "LED_D"
+		(at 392.43 71.12 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9559582e-4b00-45f7-a6c7-d9300fea9be8")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 299.72 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "5beb05b0-75bd-4b8f-a431-1667b436cbe8")
+		(property "Reference" "R22"
+			(at 299.72 89.408 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 299.72 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 299.72 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 299.72 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 299.72 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 299.72 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "afaaba99-d092-4cf7-addf-5af51fc90789")
+		)
+		(pin "2"
+			(uuid "f63305a3-3fd7-497a-98f9-c718b984a0bf")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R22")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 309.88 91.44 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "203e158c-74dd-4cfe-8a2a-e56ec232ba85")
+		(property "Reference" "D12"
+			(at 309.88 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 309.88 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 309.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 309.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 309.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 309.88 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b824956-5831-4491-9ecd-5543a628cb30")
+		)
+		(pin "2"
+			(uuid "78869c24-fc16-45d0-990f-31829e148222")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D12")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 303.53 91.44) (xy 306.07 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "47616578-2ebd-4723-aecd-8084ab80bfb7")
+	)
+	(wire
+		(pts
+			(xy 295.91 91.44) (xy 293.37 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6aca16c8-6cf5-4ab1-a5a5-82c2c1eaaf9b")
+	)
+	(label "LED_D"
+		(at 293.37 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "19aee05c-0734-4d47-b91c-d8fdb13a3cda")
+	)
+	(wire
+		(pts
+			(xy 313.69 91.44) (xy 316.23 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd6d0bec-9fb7-4e77-ba9e-3360477772a0")
+	)
+	(label "LED_A"
+		(at 316.23 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "1d8401ca-1106-4c4c-8c2b-911d4166f5c3")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 337.82 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07716606-39b7-470a-a00c-914f5d07fa6a")
+		(property "Reference" "R23"
+			(at 337.82 89.408 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 337.82 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 337.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 337.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 337.82 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e363525a-49c4-4c0f-b617-dcf440d351e1")
+		)
+		(pin "2"
+			(uuid "1e2724aa-b67e-48eb-bac6-f7485deee181")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R23")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 347.98 91.44 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "90aa1fce-5131-485f-9525-6c90c90a8432")
+		(property "Reference" "D13"
+			(at 347.98 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Yellow"
+			(at 347.98 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 347.98 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 347.98 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 347.98 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C2296"
+			(at 347.98 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "8cc72dd0-140c-4ab5-8594-a8b8cbe9e26a")
+		)
+		(pin "2"
+			(uuid "d0e35bea-7552-4fba-90ae-c631587d3f34")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D13")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 341.63 91.44) (xy 344.17 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9dfb9a2f-fbaa-4d5d-9150-821414c8e6b4")
+	)
+	(wire
+		(pts
+			(xy 334.01 91.44) (xy 331.47 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a51c4fcc-01a1-428d-92f0-954e61485170")
+	)
+	(label "LED_D"
+		(at 331.47 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ed8911ac-713f-4a40-8e84-958c5e31173d")
+	)
+	(wire
+		(pts
+			(xy 351.79 91.44) (xy 354.33 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "87484de9-f506-4f3f-9235-da2df346c943")
+	)
+	(label "LED_B"
+		(at 354.33 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "9b08965c-2669-4001-9142-db9952997f32")
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 375.92 91.44 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1560799f-8d69-4c0a-9210-17c1efdf98ef")
+		(property "Reference" "R24"
+			(at 375.92 89.408 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "220"
+			(at 375.92 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 375.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 375.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 375.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C22962"
+			(at 375.92 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b4280e8-29a0-4282-936a-5e448c4885fe")
+		)
+		(pin "2"
+			(uuid "62edb225-9ca7-417b-8f77-10433c113c67")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R24")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:LED")
+		(at 386.08 91.44 180)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "51e73b8b-b2de-4f26-9521-0a75735734bf")
+		(property "Reference" "D14"
+			(at 386.08 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Red"
+			(at 386.08 88.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
+			(at 386.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 386.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 386.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C84256"
+			(at 386.08 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "b05c87c1-bd36-4499-af10-416d63a20f72")
+		)
+		(pin "2"
+			(uuid "0c5bb316-3345-4afe-b54e-3cad76d547b4")
+		)
+		(instances
+			(project "devkitc-tad"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "D14")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 379.73 91.44) (xy 382.27 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b02ce30e-aef0-4a0b-a6cf-d3dd80abf38a")
+	)
+	(wire
+		(pts
+			(xy 372.11 91.44) (xy 369.57 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "86e846d2-846c-4efd-af3a-57d7f792916d")
+	)
+	(label "LED_D"
+		(at 369.57 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "26509854-a0a5-4c2c-b127-cb2580c9b297")
+	)
+	(wire
+		(pts
+			(xy 389.89 91.44) (xy 392.43 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "993bcf9e-83c8-4578-bce7-ea8dfbeb61df")
+	)
+	(label "LED_C"
+		(at 392.43 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "52a14360-2393-4340-899d-515b93740a4f")
+	)
+	(text "Charlieplexed 4x3: row = anode pin high, LED_A..D on IO14/4/18/19"
+		(exclude_from_sim no)
+		(at 289.56 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fa47ac3-60bf-4a33-a9e6-23598d5f4e37")
 	)
 	(sheet_instances
 		(path "/"
