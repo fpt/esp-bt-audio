@@ -18377,7 +18377,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 309.88 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18420,7 +18420,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 309.88 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -18609,7 +18609,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 347.98 27.94 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18652,7 +18652,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 347.98 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -19073,7 +19073,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 309.88 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19116,7 +19116,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 309.88 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19305,7 +19305,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 347.98 48.26 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19348,7 +19348,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 347.98 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19769,7 +19769,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 309.88 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19812,7 +19812,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 309.88 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -20001,7 +20001,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 347.98 68.58 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20044,7 +20044,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 347.98 71.12 0)
 			(hide yes)
 			(show_name no)
@@ -20465,7 +20465,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 309.88 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20508,7 +20508,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 309.88 91.44 0)
 			(hide yes)
 			(show_name no)
@@ -20697,7 +20697,7 @@
 				)
 			)
 		)
-		(property "Value" "Yellow"
+		(property "Value" "Red"
 			(at 347.98 88.9 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -20740,7 +20740,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C2296"
+		(property "LCSC" "C84256"
 			(at 347.98 91.44 0)
 			(hide yes)
 			(show_name no)
