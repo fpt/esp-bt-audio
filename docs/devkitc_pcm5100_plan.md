@@ -1,7 +1,7 @@
 # devkitc-pcm5100 の検討
 
 devkitc-pt（PT8211 ＋ LM4881）の DAC を PCM5100A に替えた版のベースボードの検討（2026-12-02）。
-ESP32-DevKitC、電池、昇圧 5V、VDDA（NJM2884U1-33）、ボタン、LED、Grove は devkitc-pt と同じ（`devkitc_pt8211_plan.md`）。
+ESP32-DevKitC、電池、昇圧 5V、ボタン、LED、Grove は devkitc-pt と同じ（`devkitc_pt8211_plan.md`）。
 回路図は `devkitc-pcm/devkitc-pcm.kicad_sch`（devkitc-pt の回路図を元にした）。
 
 参照した資料:
@@ -46,7 +46,7 @@ GPIO26/25/27 (BCK/WS/DIN) --> PCM5100A (U2) --> 470Ω + 2.2nF --> LINE_L / LINE_
 
 | ピン | 接続 | 理由 |
 |---|---|---|
-| CPVDD（1）、AVDD（8） | VDDA（3.3V、NJM2884） | アナログ側。0.1µF ＋ 10µF ずつ（C28 ／ C29、C30 ／ C31） |
+| CPVDD（1）、AVDD（8） | VDDA（3.3V、LP5907） | アナログ側。0.1µF ＋ 10µF ずつ（C28 ／ C29、C30 ／ C31） |
 | DVDD（20） | +3V3（DevKitC の 3V3） | デジタル側。I/O も 3.3V になる。0.1µF ＋ 10µF（C1 ／ C2） |
 | LDOO（18） | 0.1µF ＋ 10µF（C25 ／ C26） | 内部 LDO（1.8V）の出力。外から電源は入れない |
 | CAPP（2）／ CAPM（4） | 2.2µF（C24） | チャージポンプのフライングコンデンサ |

@@ -5,6 +5,193 @@
 	(uuid "d81566a3-7efd-4872-99ce-e846bc969601")
 	(paper "A3")
 	(lib_symbols
+		(symbol "Regulator_Linear:LP5907MFX-3.3"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "U"
+				(at -3.81 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "LP5907MFX-3.3"
+				(at 6.35 6.35 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+				(at 0 8.89 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lp5907.pdf"
+				(at 0 12.7 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "250-mA Ultra-Low-Noise Low-IQ LDO, 3.3V, SOT-23"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "Single Output LDO Low-Noise"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "SOT?23*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "LP5907MFX-3.3_0_1"
+				(rectangle
+					(start -5.08 -5.08)
+					(end 5.08 5.08)
+					(stroke
+						(width 0.254)
+						(type default)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin power_in line
+					(at -7.62 2.54 0)
+					(length 2.54)
+					(name "IN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at 0 -7.62 90)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin input line
+					(at -7.62 0 0)
+					(length 2.54)
+					(name "EN"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin no_connect line
+					(at 5.08 0 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_out line
+					(at 7.62 2.54 180)
+					(length 2.54)
+					(name "OUT"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Audio:PCM5100A"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -9501,17 +9688,6 @@
 		)
 		(uuid "9ef2d3de-5ddc-4950-b5c2-baef3f9708bb")
 	)
-	(text "VDDA: +5V -> ferrite -> NJM2884U1-33 (3.3 V LDO)"
-		(exclude_from_sim no)
-		(at 137.16 88.9 0)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify left bottom)
-		)
-		(uuid "b47ae682-6a8d-426d-89b1-b0e1ca00368a")
-	)
 	(text "J4: JST PH vertical (micro:bit box). Pin 1 = + (check)"
 		(exclude_from_sim no)
 		(at 137.16 76.2 0)
@@ -9619,12 +9795,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "2a923e85-f2d8-42ce-aece-384b5e9c442d")
-	)
-	(junction
-		(at 157.48 102.87)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "2fe77607-6b3d-4d1d-bb72-722b432ab5be")
 	)
 	(junction
 		(at 62.23 124.46)
@@ -9743,10 +9913,6 @@
 	(no_connect
 		(at 88.9 40.64)
 		(uuid "9920be19-73b0-45e2-b64b-1f73548e071d")
-	)
-	(no_connect
-		(at 180.34 102.87)
-		(uuid "a73d1ce1-f543-4e4d-b8bb-f4c47c6d8134")
 	)
 	(no_connect
 		(at 58.42 60.96)
@@ -10530,16 +10696,6 @@
 	)
 	(wire
 		(pts
-			(xy 157.48 102.87) (xy 157.48 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8a21714b-5e85-4ec4-9f91-2f0a22c4b96c")
-	)
-	(wire
-		(pts
 			(xy 58.42 43.18) (xy 53.34 43.18)
 		)
 		(stroke
@@ -10657,16 +10813,6 @@
 			(type default)
 		)
 		(uuid "9916ff5f-5c1e-4972-b017-bace65ab3727")
-	)
-	(wire
-		(pts
-			(xy 157.48 97.79) (xy 160.02 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "9b577748-a709-4364-9491-26d81493a32b")
 	)
 	(wire
 		(pts
@@ -10900,16 +11046,6 @@
 	)
 	(wire
 		(pts
-			(xy 170.18 110.49) (xy 170.18 113.03)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "c7be4e81-4732-4b28-a746-76ec38936d27")
-	)
-	(wire
-		(pts
 			(xy 299.72 213.36) (xy 294.64 213.36)
 		)
 		(stroke
@@ -11037,16 +11173,6 @@
 			(type default)
 		)
 		(uuid "dc5aa5ad-bab7-4694-a9dd-79997da18a0b")
-	)
-	(wire
-		(pts
-			(xy 149.86 102.87) (xy 160.02 102.87)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "e0d4cb1d-4f1b-4938-b7ca-a8c4668e4975")
 	)
 	(wire
 		(pts
@@ -11187,16 +11313,6 @@
 			(type default)
 		)
 		(uuid "fa68007f-ac02-4b6d-b760-ce03585f25d2")
-	)
-	(wire
-		(pts
-			(xy 180.34 97.79) (xy 187.96 97.79)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "fad45468-2b20-4834-abd3-ecc40602289d")
 	)
 	(wire
 		(pts
@@ -13110,6 +13226,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23630"
+			(at 81.28 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "0c880db7-64cb-4945-b698-f62593418f57")
 		)
@@ -14110,6 +14237,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C23630"
+			(at 81.28 237.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "6b00745d-c5a6-4c56-a6a6-3599a6099eac")
 		)
@@ -14886,6 +15024,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C1604"
+			(at 124.46 222.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "754cc476-3a30-4bdd-aca7-0335d959a762")
 		)
@@ -15129,6 +15278,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 124.46 234.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C1604"
 			(at 124.46 234.95 0)
 			(hide yes)
 			(show_name no)
@@ -15464,84 +15624,6 @@
 			(project "devkitc-pcm"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "#PWR60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 170.18 113.03 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "52f93aa3-de8c-431d-90de-b374d2915e20")
-		(property "Reference" "#PWR89"
-			(at 170.18 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 170.18 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 170.18 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 170.18 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 170.18 113.03 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "9ba84ed9-5407-4676-97a6-a76fdc74af6d")
-		)
-		(instances
-			(project "devkitc-pcm"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "#PWR89")
 					(unit 1)
 				)
 			)
@@ -16707,6 +16789,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 113.03 231.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
 			(at 113.03 231.14 0)
 			(hide yes)
 			(show_name no)
@@ -19202,6 +19295,17 @@
 			)
 		)
 		(property "Description" "Resistor"
+			(at 113.03 218.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23179"
 			(at 113.03 218.44 0)
 			(hide yes)
 			(show_name no)
@@ -22227,7 +22331,7 @@
 				)
 			)
 		)
-		(property "LCSC" ""
+		(property "LCSC" "C23240"
 			(at 247.65 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -24696,6 +24800,17 @@
 				)
 			)
 		)
+		(property "LCSC" "C15127"
+			(at 172.72 33.02 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "4254c1b9-aa2a-46b9-b7bd-2b0c43378632")
 		)
@@ -24800,95 +24915,6 @@
 			(project "devkitc-pcm"
 				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
 					(reference "R11")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "MyLibrary:Nisshinbo_NJM2884U1")
-		(at 170.18 100.33 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "fa132025-8ce2-4503-9aa0-e21f09ef950c")
-		(property "Reference" "U4"
-			(at 170.18 92.71 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "NJM2884U1-33"
-			(at 170.18 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-89-5"
-			(at 170.18 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://akizukidenshi.com/goodsaffix/NJM2884_2884A_J.pdf"
-			(at 170.18 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "500mA low-noise LDO (45uVrms, 75dB at 1kHz), VIN 2.3-9V (max 10V), CONTROL on >= 1.6V / off <= 0.6V, CIN >= 0.33uF, COUT >= 2.2uF ceramic. SOT-89-5 (U1). Akizuki 110673 (3.3V)"
-			(at 170.18 100.33 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "5"
-			(uuid "34e045d6-5617-485a-9110-bc8d6c4624bb")
-		)
-		(pin "1"
-			(uuid "8e9d205b-9cac-476d-bd04-72b00ebf0e60")
-		)
-		(pin "2"
-			(uuid "f8dcf3ae-e613-48fd-9893-4fe03fce14f2")
-		)
-		(pin "4"
-			(uuid "2aa49099-5d0e-4da7-84a7-12b93035059c")
-		)
-		(pin "3"
-			(uuid "595a65fd-b8ca-4046-bae8-a2d0ab39abd7")
-		)
-		(instances
-			(project "devkitc-pcm"
-				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
-					(reference "U4")
 					(unit 1)
 				)
 			)
@@ -25220,6 +25246,264 @@
 				)
 			)
 		)
+	)
+	(text "VDDA: +5V -> ferrite -> LP5907MFX-3.3 (low-noise LDO, EN tied to IN)"
+		(exclude_from_sim no)
+		(at 137.16 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4fae84b8-56c6-430d-a143-c65a43be1741")
+	)
+	(symbol
+		(lib_id "Regulator_Linear:LP5907MFX-3.3")
+		(at 170.18 100.33 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "496809e1-b955-45fc-a4f6-70c2803fca02")
+		(property "Reference" "U4"
+			(at 166.37 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LP5907MFX-3.3"
+			(at 176.53 93.98 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+			(at 170.18 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/lp5907.pdf"
+			(at 170.18 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "250-mA Ultra-Low-Noise Low-IQ LDO, 3.3V, SOT-23"
+			(at 170.18 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "69072ba3-8e7f-48dd-a68b-c17501cd61fa")
+		)
+		(pin "2"
+			(uuid "733b1d37-bae7-4f17-86d9-078e350413da")
+		)
+		(pin "3"
+			(uuid "0aeb91f2-70b9-4bcc-937a-c25658ebd2e0")
+		)
+		(pin "4"
+			(uuid "9de845cc-f66b-48b3-be57-34cec8f68a94")
+		)
+		(pin "5"
+			(uuid "a9b0a4eb-aed1-4edd-a5c6-5dcacfb86d5c")
+		)
+		(instances
+			(project "devkitc-pcm"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "U4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 149.86 102.87) (xy 157.48 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "afbb5d76-6842-4145-bc0d-70afb8097d5f")
+	)
+	(wire
+		(pts
+			(xy 157.48 102.87) (xy 157.48 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "eda7b07f-ec75-44d1-bad1-28f83c3f1d6d")
+	)
+	(wire
+		(pts
+			(xy 157.48 100.33) (xy 157.48 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0315f7df-a00f-4bf6-9cb1-447a9a84a67c")
+	)
+	(wire
+		(pts
+			(xy 157.48 97.79) (xy 162.56 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "817899fa-bbce-454d-912f-d41b2475bfa6")
+	)
+	(wire
+		(pts
+			(xy 157.48 100.33) (xy 162.56 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e4c20893-dc47-4654-9aab-b481040e7509")
+	)
+	(junction
+		(at 157.48 100.33)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "e92c6272-7023-407e-98e4-59105c4f9233")
+	)
+	(wire
+		(pts
+			(xy 177.8 97.79) (xy 187.96 97.79)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "522cd14b-3e74-49ae-b106-83870741f381")
+	)
+	(wire
+		(pts
+			(xy 170.18 107.95) (xy 170.18 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9c4228fc-4b7f-4d1b-92f8-d66b4261927b")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 170.18 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "a23863d0-a22f-4585-9a1f-b6e7bf7d814b")
+		(property "Reference" "#PWR141"
+			(at 170.18 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 170.18 114.3 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 170.18 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 170.18 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 170.18 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32af2815-5dc1-413e-a410-4b1b3df38b01")
+		)
+		(instances
+			(project "devkitc-pcm"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR141")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(no_connect
+		(at 175.26 100.33)
+		(uuid "a8246683-cd34-445d-b909-e2994d65180e")
 	)
 	(sheet_instances
 		(path "/"
