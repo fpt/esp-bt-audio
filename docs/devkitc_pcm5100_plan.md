@@ -2,7 +2,7 @@
 
 devkitc-pt（PT8211 ＋ LM4881）の DAC を PCM5100A に替えた版のベースボードの検討（2026-12-02）。
 ESP32-DevKitC、電池、昇圧 5V、VDDA（NJM2884U1-33）、ボタン、LED、Grove は devkitc-pt と同じ（`devkitc_pt8211_plan.md`）。
-回路図は `devkitc-pcm/devkit-pcm.kicad_sch`（devkitc-pt の回路図を元にした）。
+回路図は `devkitc-pcm/devkitc-pcm.kicad_sch`（devkitc-pt の回路図を元にした）。
 
 参照した資料:
 
@@ -103,7 +103,7 @@ LCSC 番号が未定の部品（JLCPCB のツールで Basic を選ぶ）:
 
 ## 8. 確認すること
 
-- [ ] `devkit-pcm` のファイル名（フォルダは `devkitc-pcm`）。必要ならそろえる
+- [x] ファイル名を `devkitc-pcm` にそろえた
 - [ ] PCB を回路図から更新（F8）。RV1 を消し、U2 を TSSOP-20 にし、JP1 ／ JP2 をジャックの近くに置く
 - [ ] PCM5100A のまわりの配置。VNEG と CAPP ／ CAPM のコンデンサはピンのすぐそば。アナログ出力は DevKitC と昇圧から離す
 - [ ] 発注前に `lcsc-check`

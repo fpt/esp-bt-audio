@@ -507,7 +507,7 @@
     "pinned_symbol_libs": []
   },
   "meta": {
-    "filename": "devkitc-pt.kicad_pro",
+    "filename": "devkitc-pcm.kicad_pro",
     "version": 3
   },
   "net_settings": {
@@ -700,8 +700,8 @@
     "subpart_id_separator": 0,
     "top_level_sheets": [
       {
-        "filename": "devkitc-pt.kicad_sch",
-        "name": "devkitc-pt",
+        "filename": "devkitc-pcm.kicad_sch",
+        "name": "devkitc-pcm",
         "uuid": "d81566a3-7efd-4872-99ce-e846bc969601"
       }
     ],
@@ -711,7 +711,7 @@
   "sheets": [
     [
       "d81566a3-7efd-4872-99ce-e846bc969601",
-      "devkitc-pt"
+      "devkitc-pcm"
     ]
   ],
   "text_variables": {},
