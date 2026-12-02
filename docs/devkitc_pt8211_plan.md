@@ -3,6 +3,7 @@
 TAD5142 が届くまでの代わりに作る、PT8211 ＋ LM4881 版のベースボードの検討（2026-12-02）。
 ESP32-DevKitC を挿す構成と電池まわりは `single_board_plan.md`（devkitc-tad）と同じで、違うのはオーディオ部と電源電圧。
 v0.2.0 のノイズの経緯は `v0.2.0_conclusion.md` を参照。
+回路図は `devkitc-pt/devkitc-pt.kicad_sch`（devkitc-tad の回路図を元にした。10 章に決めたことをまとめた）。
 
 参照した資料（リポジトリの外、`../resources/`）:
 
@@ -217,12 +218,60 @@ v0.2.0 と同じ。ファームウェアは `CONFIG_BTR_DAC_PT8211`（LSB 詰め
 ## 9. 未決定・未確認
 
 - [ ] 7 章の確認をするか、省いて基板を作るか
-- [ ] LDO の品種（4.3）
-- [ ] ポットの位置と値（5.2）。PT8211 の負荷の条件
-- [ ] FB の抵抗の値と、Basic にあるか（4.3）
-- [ ] LED をどうするか（6 章）
+- [x] LDO の品種（4.3）: NJM2884U1-33（10 章）
+- [x] ポットの位置と値（5.2）: PT8211 と LM4881 の間、RK12L12C0A0E 10kA（10 章）
+- [ ] PT8211 の負荷: 10k のポットと Ri = 20k で、最大のとき約 6.7k（5.2）。歪みが出るなら Ri ／ Rf を上げる
+- [ ] FB の抵抗の値と、Basic にあるか（4.3）。750k、20k、220pF の LCSC 番号は未設定
+- [x] LED をどうするか（6 章）: 2 個（10 章）
+- [x] RK12L のフットプリントの向き（10 章）。Vertical（軸は基板に垂直）、図番 1 の挿入側から見た図に合わせた
+- [ ] DevKitC のピン列の間隔（25.4mm、`single_board_plan.md` と同じく未確認）
 - [ ] JLCPCB に実装を頼む範囲と、発注の締め切り（クリスマスから逆算する）
 - [ ] 5V のときの電池の持ちと、アルカリ電池での電圧降下の実測
 - [ ] USB と電池を同時につないだときの動き
 - [ ] `i2s_audio_design.md` の PT8211 の電源電圧と VIH の記述を直す（4.1）
 - [ ] LM4881 の SHUTDOWN を解除したときのポップ音（v0.2.0 から未確認）
+
+## 10. 回路図で決めたこと（2026-12-02）
+
+`devkitc-pt/devkitc-pt.kicad_sch`。devkitc-tad の回路図をコピーし、TAD5142 まわり、出力のジャンパーとスルーホール、テストポイント（VREF、DREG）、LED 12 個を外して作った。電池、逆接続保護、TPS61023、電源ラッチ、ボタン、電池電圧の分圧は devkitc-tad と同じ。
+
+| 項目 | 内容 |
+|---|---|
+| 昇圧 | TPS61023 の FB を 750k（R5）／ 100k（R6）にして 5.06V。フィードフォワード C10 は 220pF（要確認、4.3） |
+| DevKitC | +5V を U1 の 5V ピン（J2-19）へ。C12（22µF）、C13（0.1µF）をその近く。3V3 ピン（J2-1）は使わない |
+| VDDA | +5V → FB1（GZ1608D601TF）→ VDDA_F → U4 NJM2884U1-33 → VDDA。U4 の CONTROL は VIN につないで常にオン（5V が出ている間だけ動く）。入力 C23 1µF、出力 C14 10µF |
+| NJM2884U1 | SOT-89-5。1 CONTROL、2 GND（タブ）、3 NC、4 VOUT、5 VIN。CONTROL は 1.6V 以上でオン、0.6V 以下でオフ。CIN 0.33µF 以上、COUT 2.2µF 以上（セラミック可）。入力 2.3〜9V（最大 10V）、出力雑音 45µVrms、リップル除去比 75dB（データシート `NJM2884_2884A_J.pdf`）。秋月 110673（5 個入り）。シンボルは `MyLibrary:Nisshinbo_NJM2884U1`、フットプリントは `Package_TO_SOT_SMD:SOT-89-5`（パッドの番号は同じ） |
+| PT8211（U2） | VDD = VDDA、0.1µF（C1）＋ 10µF（C2）。BCK ／ WS ／ DIN は GPIO26 ／ 25 ／ 27 に直結（devkitc-tad にあった 33Ω は外した） |
+| ポット（RV1） | Alps RK12L12C0A0E（2 連、10kA、Vertical ＝ 軸は基板に垂直、秋月 117473）。左が RV1-1〜3、右が RV1-4〜6、3 ／ 6 が時計回りの端で入力、1 ／ 4 が GND、2 ／ 5 が出力。フットプリントは `MyLibrary:Alps_RK12L12C0A0E_Double_Vertical`（references/RK12L12.pdf の図番 1。端子 1 列 2mm ピッチ、取付金具は軸の中心の左右 13mm 間隔、端子の列は軸の中心から 11mm） |
+| 信号の流れ | PT8211 → C3 ／ C4（1µF）→ ポット → C5 ／ C6（1µF）→ R1 ／ R2（20k）→ LM4881。帰還は R8 ／ R15（20k）と C19 ／ C20（220pF）で 1 倍 |
+| LM4881（U5） | VDD = VDDA、0.1µF（C17）＋ 10µF（C18）。BYPASS は C7 1µF と、10µF にするための C16（付けなくてもよい）。SHUTDOWN は R3 100k で VDDA に上げ、GPIO23 で Low にすると動く |
+| 出力 | C21 ／ C22（470µF、スルーホール、8mm、P3.5mm）→ ジャック J1 の T ／ R。スリーブは GND |
+| LED | 2 個。赤 D3（NCD0805R1、C84256）を GPIO14、黄 D4（KT-0805Y、C2296）を GPIO4。どちらも 220Ω（C22962）で GND へ。チャーリープレクシングはこの基板ではしない |
+| Grove | J5 Grove I2C（`MyLibrary:Grove I2C`）: SCL = GPIO22、SDA = GPIO21、R16 ／ R17 4.7k（C23162）で 3.3V にプルアップ（モジュール側にあれば付けない）。J6 Grove AD（`MyLibrary:Grove AD`）: AD0 = GPIO32、AD1 = GPIO33（ADC1。Bluetooth 中も使える。デジタルにも使える）。どちらも VCC は DevKitC の 3V3（J2-1）、GND は共通 |
+| DevKitC のソケット | `MyLibrary:Espressif_ESP32-DevKitC_Socket_2x19_P2.54mm`（ジグザグでない、穴 1.0mm） |
+
+- LCSC 番号を入れていない部品: R5（750k）、R1 ／ R2 ／ R8 ／ R15（20k）、C10 ／ C19 ／ C20（220pF）。JLCPCB のツールで Basic から選ぶ
+- 手はんだ: U2（PT8211）、U5（LM4881MX）、U4（NJM2884U1-33、秋月）、RV1、C21 ／ C22、J1、J4、ソケット、スイッチ。JLCPCB のツールで BOM と POS の両方から外す
+- RK12L の取付穴の図は「挿入側より見る」（部品面から見た図）。左から ②①1 2 3③ で、フットプリントのパッド番号は 2 1 4 5 6 3 の順に並ぶ
+
+## A1. 利用者が買うもの
+[115673]ESP32-DevKitC-32E ESP32-WROOM-32E開発ボード 4MB
+https://akizukidenshi.com/catalog/g/g115673/
+[105779]分割ロングピンソケット 1×42 (42P)
+https://akizukidenshi.com/catalog/g/g105779/
+[112802]PHコネクター ベース付ポスト トップ型 2P B2B-PH-K-S
+https://akizukidenshi.com/catalog/g/g112802/
+[112665]電池ボックス 単3×2本 PHコネクター付
+https://akizukidenshi.com/catalog/g/g112665/
+[117061]16bit2chDAコンバーター PT8211
+https://akizukidenshi.com/catalog/g/g117061/
+[107869]デュアル200mWオーディオ・パワーアンプIC LM4881MX
+https://akizukidenshi.com/catalog/g/g107869/
+[110673]低飽和型レギュレーター 3.3V500mA NJM2884U1-33
+https://akizukidenshi.com/catalog/g/g110673/
+[117473]基板取付用2連ボリューム A10kΩ
+https://akizukidenshi.com/catalog/g/g117473/
+[102460]3.5mm小型ステレオミニジャック 基板取付用
+https://akizukidenshi.com/catalog/g/g102460/
+[108426]電解コンデンサー 470μF16V105℃ ルビコンWXA
+https://akizukidenshi.com/catalog/g/g108426/
