@@ -5,6 +5,298 @@
 	(uuid "d81566a3-7efd-4872-99ce-e846bc969601")
 	(paper "A3")
 	(lib_symbols
+		(symbol "MyLibrary:Grove AD"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Grove AD"
+				(at -0.254 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyLibrary:Grove AD"
+				(at 0.762 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Grove AD_1_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin bidirectional line
+					(at -7.62 3.81 0)
+					(length 2.54)
+					(name "AD0"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -7.62 1.27 0)
+					(length 2.54)
+					(name "AD1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -1.27 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "MyLibrary:Grove I2C"
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "J"
+				(at 1.27 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "Grove I2C"
+				(at -0.254 -7.62 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" "MyLibrary:Grove I2C"
+				(at 0.762 -9.144 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "Grove I2C_1_1"
+				(rectangle
+					(start -5.08 6.35)
+					(end 3.81 -6.35)
+					(stroke
+						(width 0)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(pin input line
+					(at -7.62 3.81 0)
+					(length 2.54)
+					(name "SCL"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin bidirectional line
+					(at -7.62 1.27 0)
+					(length 2.54)
+					(name "SDA"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -1.27 0)
+					(length 2.54)
+					(name "VCC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin power_in line
+					(at -7.62 -3.81 0)
+					(length 2.54)
+					(name "GND"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Battery_Management:MCP73831-2-OT"
 			(exclude_from_sim no)
 			(in_bom yes)
@@ -3029,7 +3321,7 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "Device:R_Potentiometer_Dual"
+		(symbol "Device:R_Potentiometer_Dual_MountingPin"
 			(pin_names
 				(offset 1.016)
 				(hide yes)
@@ -3049,7 +3341,7 @@
 					)
 				)
 			)
-			(property "Value" "R_Potentiometer_Dual"
+			(property "Value" "R_Potentiometer_Dual_MountingPin"
 				(at 0 1.905 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3081,7 +3373,7 @@
 					)
 				)
 			)
-			(property "Description" "Dual potentiometer"
+			(property "Description" "Dual potentiometer with a mounting pin"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
@@ -3169,7 +3461,7 @@
 					)
 				)
 			)
-			(symbol "R_Potentiometer_Dual_0_1"
+			(symbol "R_Potentiometer_Dual_MountingPin_0_1"
 				(rectangle
 					(start -8.89 -1.524)
 					(end -3.81 -3.556)
@@ -3433,7 +3725,27 @@
 					)
 				)
 			)
-			(symbol "R_Potentiometer_Dual_1_1"
+			(symbol "R_Potentiometer_Dual_MountingPin_1_1"
+				(polyline
+					(pts
+						(xy -1.27 -4.578) (xy 1.27 -4.578)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(text "Mounting"
+					(at 0 -4.066 0)
+					(effects
+						(font
+							(size 0.381 0.381)
+						)
+					)
+				)
 				(pin passive line
 					(at -10.16 -2.54 0)
 					(length 1.27)
@@ -3535,6 +3847,24 @@
 						)
 					)
 					(number "6"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -7.62 90)
+					(length 3.048)
+					(name "MountPin"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "MP"
 						(effects
 							(font
 								(size 1.27 1.27)
@@ -8829,10 +9159,6 @@
 		(uuid "32e84951-7773-4a36-8e15-a29047887fa0")
 	)
 	(no_connect
-		(at 88.9 35.56)
-		(uuid "465199ec-f8ac-4231-83d8-7af6a107d600")
-	)
-	(no_connect
 		(at 88.9 33.02)
 		(uuid "49fef1fe-0c85-47e4-95e4-2fcfb4cc5898")
 	)
@@ -8869,24 +9195,12 @@
 		(uuid "86cd7fea-7b40-476d-9436-d6cd6e67d4ee")
 	)
 	(no_connect
-		(at 58.42 38.1)
-		(uuid "8afddc95-467e-48bb-9fe0-4e16f437df23")
-	)
-	(no_connect
 		(at 88.9 30.48)
 		(uuid "8b5efa74-3f13-4064-8873-36160164fcee")
 	)
 	(no_connect
 		(at 88.9 40.64)
 		(uuid "9920be19-73b0-45e2-b64b-1f73548e071d")
-	)
-	(no_connect
-		(at 88.9 27.94)
-		(uuid "9a19e3a1-9cca-4b66-ae30-ca954fca8c65")
-	)
-	(no_connect
-		(at 58.42 40.64)
-		(uuid "a65bb82a-4323-47db-b610-84078c0cc50c")
 	)
 	(no_connect
 		(at 180.34 102.87)
@@ -8899,10 +9213,6 @@
 	(no_connect
 		(at 58.42 25.4)
 		(uuid "c1f91832-998e-45ff-9c51-fc08496695bb")
-	)
-	(no_connect
-		(at 58.42 22.86)
-		(uuid "d5460149-1679-4c6c-b52a-f23e827f8c9a")
 	)
 	(no_connect
 		(at 58.42 53.34)
@@ -9848,6 +10158,16 @@
 	)
 	(wire
 		(pts
+			(xy 73.66 163.83) (xy 73.66 157.48)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "da00e28c-399e-457e-9d5a-d7a80c03bee2")
+	)
+	(wire
+		(pts
 			(xy 27.94 105.41) (xy 25.4 105.41)
 		)
 		(stroke
@@ -9915,6 +10235,16 @@
 			(type default)
 		)
 		(uuid "ebc34320-154c-43a0-be5c-2b977f3734ef")
+	)
+	(wire
+		(pts
+			(xy 152.4 143.51) (xy 157.48 143.51)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "edea7637-1007-4cf7-bd9f-277643b3ee6e")
 	)
 	(wire
 		(pts
@@ -10115,6 +10445,16 @@
 			(justify right bottom)
 		)
 		(uuid "4c2bd9ed-7fb8-40e7-8861-2eb49548a705")
+	)
+	(label "PWR_BTN"
+		(at 157.48 143.51 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4f052e0b-04fd-4922-94fe-4aa3188128fc")
 	)
 	(label "POT_R_W"
 		(at 29.21 160.02 180)
@@ -15080,7 +15420,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R_Potentiometer_Dual")
+		(lib_id "Device:R_Potentiometer_Dual_MountingPin")
 		(at 73.66 149.86 0)
 		(unit 1)
 		(body_style 1)
@@ -15089,30 +15429,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "726099c1-3272-4717-b661-a558e7f37ef0")
 		(property "Reference" "RV1"
-			(at 73.66 146.05 0)
+			(at 72.898 146.304 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Value" "10kA"
-			(at 73.66 147.955 0)
+			(at 71.882 148.082 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify left)
 			)
 		)
 		(property "Footprint" "MyLibrary:Alps_RK12L12C0A0E_Double_Vertical"
-			(at 73.66 149.86 0)
+			(at 80.01 151.765 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -15123,6 +15464,17 @@
 			)
 		)
 		(property "Datasheet" ""
+			(at 80.01 151.765 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Dual potentiometer with a mounting pin"
 			(at 73.66 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15133,7 +15485,51 @@
 				)
 			)
 		)
-		(property "Description" "Dual potentiometer"
+		(property "Sim.Library" "${KICAD9_SYMBOL_DIR}/Simulation_SPICE.sp"
+			(at 73.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Name" "pot_dual"
+			(at 73.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Device" "SUBCKT"
+			(at 73.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Pins" "1=r1A 2=wA 3=r0A 4=r1B 5=wB 6=r0B"
+			(at 73.66 149.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sim.Params" "Rtot=1 wpos=0.4"
 			(at 73.66 149.86 0)
 			(hide yes)
 			(show_name no)
@@ -15161,6 +15557,9 @@
 		)
 		(pin "6"
 			(uuid "4f8380a6-4faa-40bb-88d2-3e39b2ce2ad9")
+		)
+		(pin "MP"
+			(uuid "c4c7f556-d18d-4702-97b1-24b59210f6be")
 		)
 		(instances
 			(project "devkitc-pt"
@@ -18803,6 +19202,84 @@
 		)
 	)
 	(symbol
+		(lib_id "power:GND")
+		(at 73.66 163.83 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1c91277-e832-460d-af0f-e5c05e9d76f2")
+		(property "Reference" "#PWR0104"
+			(at 73.66 170.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 73.66 167.64 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 73.66 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f8acbe47-8008-4681-8fc8-487ee8f98718")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+5V")
 		(at 256.54 50.8 0)
 		(unit 1)
@@ -20444,23 +20921,1205 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 143.51) (xy 157.48 143.51)
+			(xy 58.42 22.86) (xy 53.34 22.86)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "edea7637-1007-4cf7-bd9f-277643b3ee6e")
+		(uuid "59cc2afc-485d-4e64-985f-76a54f30e548")
 	)
-	(label "PWR_BTN"
-		(at 157.48 143.51 0)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 53.34 22.86 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ea2a18ec-696e-4461-8912-af391c80de4c")
+		(property "Reference" "#PWR111"
+			(at 57.15 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 49.784 22.86 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 53.34 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 53.34 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 53.34 22.86 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "10b5327c-589a-477f-9e4a-a30f89f7b083")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 58.42 38.1) (xy 53.34 38.1)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "97c8a142-8f93-4bb2-8da9-28f25fcdbd7f")
+	)
+	(label "GROVE_A0"
+		(at 53.34 38.1 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0a2c8a18-45a5-4583-a457-124e64839be7")
+	)
+	(wire
+		(pts
+			(xy 58.42 40.64) (xy 53.34 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "891d845b-68d5-4022-a57a-64598a3afbfa")
+	)
+	(label "GROVE_A1"
+		(at 53.34 40.64 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ebbd42b5-8a6c-49cd-a19c-5e09460ac1f1")
+	)
+	(wire
+		(pts
+			(xy 88.9 27.94) (xy 93.98 27.94)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e3ac23d-f046-4f68-96e2-8f6c94a0c479")
+	)
+	(label "I2C_SCL"
+		(at 93.98 27.94 0)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
 			(justify left bottom)
 		)
-		(uuid "4f052e0b-04fd-4922-94fe-4aa3188128fc")
+		(uuid "92a020d1-516b-42e1-a6c0-0f208b30c3a0")
+	)
+	(wire
+		(pts
+			(xy 88.9 35.56) (xy 93.98 35.56)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4a3e03c5-9f24-41e2-9657-e68426bde44e")
+	)
+	(label "I2C_SDA"
+		(at 93.98 35.56 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8196a37a-c64e-4b0b-91b7-7f057f4eb537")
+	)
+	(text "Grove: 3.3 V from the DevKitC 3V3 (J2-1). I2C on IO22 (SCL) / IO21 (SDA), AD on IO32 / IO33 (ADC1, also digital)"
+		(exclude_from_sim no)
+		(at 254 165.1 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "911bb3d8-ef7f-43c4-a92a-a1a15e4c5601")
+	)
+	(symbol
+		(lib_id "MyLibrary:Grove I2C")
+		(at 307.34 186.69 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "11e9871a-3d7d-4fef-9c93-c81f4ef2e700")
+		(property "Reference" "J5"
+			(at 308.61 186.69 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Grove I2C"
+			(at 307.086 194.31 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MyLibrary:Grove I2C"
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 186.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3b08f3e3-4e26-41c4-867a-a921718eb62e")
+		)
+		(pin "2"
+			(uuid "2ceb1e1d-bfc3-4b66-9494-1b482173303e")
+		)
+		(pin "3"
+			(uuid "e9ee5ccb-3b6c-486e-91dc-2e643a56e68e")
+		)
+		(pin "4"
+			(uuid "984ae82d-623c-466d-ae45-8ca1ac2914d9")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "J5")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "MyLibrary:Grove AD")
+		(at 307.34 214.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "166ea643-607a-48a3-880f-fe9ff291010c")
+		(property "Reference" "J6"
+			(at 308.61 214.63 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Grove AD"
+			(at 307.086 222.25 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "MyLibrary:Grove AD"
+			(at 307.34 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 307.34 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" ""
+			(at 307.34 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f28e395b-20df-4b14-92f8-aa4606b2c39d")
+		)
+		(pin "2"
+			(uuid "94831d3f-2399-478c-97d2-fa56c478ed2f")
+		)
+		(pin "3"
+			(uuid "9f9240c6-b309-42ae-9a25-45bce6ba0ca6")
+		)
+		(pin "4"
+			(uuid "16392209-002d-4736-ab2d-b03886b92bc9")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "J6")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 182.88) (xy 294.64 182.88)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "763db3b1-3ccc-4fa1-8002-f26f9d712e02")
+	)
+	(label "I2C_SCL"
+		(at 294.64 182.88 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c3a4bcde-96fc-4e9c-aa41-b8efada57f95")
+	)
+	(wire
+		(pts
+			(xy 299.72 185.42) (xy 294.64 185.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fc7ffec4-636d-4358-9764-9fc2584c1bf1")
+	)
+	(label "I2C_SDA"
+		(at 294.64 185.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d73cf9f0-919d-4ab3-adda-1ce86475cb0e")
+	)
+	(wire
+		(pts
+			(xy 299.72 187.96) (xy 294.64 187.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0e2ac893-715b-410c-8af1-79f0172b9784")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 294.64 187.96 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "94d01ef0-baca-4f0f-ac81-5169b4c912a1")
+		(property "Reference" "#PWR112"
+			(at 298.45 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 291.084 187.96 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 294.64 187.96 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2fb7426f-ed47-43c3-9a42-898fc853f874")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 190.5) (xy 297.18 190.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c8a27eb4-6cae-4733-9a67-b7fa6ae92f5f")
+	)
+	(wire
+		(pts
+			(xy 297.18 190.5) (xy 297.18 193.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fbc73754-360a-4b5f-9284-c688a2927e1d")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 297.18 193.04 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "819a7814-d346-4bdb-abf0-a9f595112e06")
+		(property "Reference" "#PWR113"
+			(at 297.18 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 297.18 196.85 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 297.18 193.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "35fc058c-b918-42b0-918f-344fe02d48e6")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR113")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 210.82) (xy 294.64 210.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1bccdfd-0bc4-4d2c-878e-efe1931904ed")
+	)
+	(label "GROVE_A0"
+		(at 294.64 210.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "ba15022b-7714-4c31-a06a-8c3ba00d406e")
+	)
+	(wire
+		(pts
+			(xy 299.72 213.36) (xy 294.64 213.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7f5815c-b8cc-49eb-9e86-078bd538922f")
+	)
+	(label "GROVE_A1"
+		(at 294.64 213.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "e5e86e92-3451-4290-b5ef-0f1efa47d47b")
+	)
+	(wire
+		(pts
+			(xy 299.72 215.9) (xy 294.64 215.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e7abef25-34a7-4b46-94ea-ff6f5b93c9c8")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 294.64 215.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "1dfdd1a6-760f-4b1c-a013-0ef0a7fea1c5")
+		(property "Reference" "#PWR114"
+			(at 298.45 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 291.084 215.9 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 294.64 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 294.64 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 294.64 215.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "6d17e0c8-f5f6-4ed9-8ffc-681f3b3ca041")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 299.72 218.44) (xy 297.18 218.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "529e157c-19a3-4c17-a47a-44c9020ba684")
+	)
+	(wire
+		(pts
+			(xy 297.18 218.44) (xy 297.18 220.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02f60179-096d-4489-8c6a-0f008fd56ed7")
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 297.18 220.98 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d3b8700e-900d-4e10-89ad-7d81a10f9fe7")
+		(property "Reference" "#PWR115"
+			(at 297.18 227.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 297.18 224.79 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 297.18 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 297.18 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 297.18 220.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "e0662147-f90f-402f-9ed8-a43c7904a28b")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR115")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 262.89 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "df27c162-9642-410e-b047-f24f0dcb5d95")
+		(property "Reference" "R16"
+			(at 264.922 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 262.89 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c2a9c9a2-e143-4e22-b2c4-83de755faf8f")
+		)
+		(pin "2"
+			(uuid "d3d77106-3aff-48bc-89e4-13afb008a46d")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 275.59 185.42 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "d1b238f6-c5b6-4838-816b-50625268824b")
+		(property "Reference" "R17"
+			(at 277.622 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.7k"
+			(at 275.59 185.42 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 275.59 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 275.59 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C23162"
+			(at 275.59 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "1369e24f-9fa4-4d5d-bf70-b9df864185b0")
+		)
+		(pin "2"
+			(uuid "a5acdbea-4141-44bf-aa6b-94238d3f48a8")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "R17")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(wire
+		(pts
+			(xy 262.89 189.23) (xy 262.89 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "096abff7-59a3-44cd-9dde-b904eb06a166")
+	)
+	(label "I2C_SCL"
+		(at 262.89 191.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "76397b2a-e038-4f64-8083-8e2968ce6e81")
+	)
+	(wire
+		(pts
+			(xy 275.59 189.23) (xy 275.59 191.77)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6bab36d5-70aa-46d8-bd0e-3abeab6dd0ba")
+	)
+	(label "I2C_SDA"
+		(at 275.59 191.77 270)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "7d2f1fdf-b846-4924-8b29-0b9a6a8547be")
+	)
+	(wire
+		(pts
+			(xy 262.89 181.61) (xy 275.59 181.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b5367b0a-c6f8-4b70-ad4a-72dfce754109")
+	)
+	(symbol
+		(lib_id "power:+3V3")
+		(at 262.89 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "3b722d22-6648-4edb-aeeb-101be813ce0f")
+		(property "Reference" "#PWR116"
+			(at 262.89 185.42 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "+3V3"
+			(at 262.89 178.054 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 262.89 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 262.89 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"+3V3\""
+			(at 262.89 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "f6d4848c-5aeb-4e78-b70a-731d912d0e4a")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#PWR116")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 275.59 181.61 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b821e538-e7d0-419a-9829-f7a29fec6fc2")
+		(property "Reference" "#FLG4"
+			(at 275.59 179.705 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 275.59 177.8 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 275.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 275.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 275.59 181.61 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "76ce1772-72ac-43d6-9655-374a57270b7c")
+		)
+		(instances
+			(project "devkitc-pt"
+				(path "/d81566a3-7efd-4872-99ce-e846bc969601"
+					(reference "#FLG4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(text "I2C pull-ups (DNP if the module has its own)"
+		(exclude_from_sim no)
+		(at 254 171.45 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "15fa4d75-43f0-4d6c-b1dd-0470ac99eed6")
 	)
 	(sheet_instances
 		(path "/"

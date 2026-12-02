@@ -247,6 +247,7 @@ v0.2.0 と同じ。ファームウェアは `CONFIG_BTR_DAC_PT8211`（LSB 詰め
 | LM4881（U5） | VDD = VDDA、0.1µF（C17）＋ 10µF（C18）。BYPASS は C7 1µF と、10µF にするための C16（付けなくてもよい）。SHUTDOWN は R3 100k で VDDA に上げ、GPIO23 で Low にすると動く |
 | 出力 | C21 ／ C22（470µF、スルーホール、8mm、P3.5mm）→ ジャック J1 の T ／ R。スリーブは GND |
 | LED | 2 個。赤 D3（NCD0805R1、C84256）を GPIO14、黄 D4（KT-0805Y、C2296）を GPIO4。どちらも 220Ω（C22962）で GND へ。チャーリープレクシングはこの基板ではしない |
+| Grove | J5 Grove I2C（`MyLibrary:Grove I2C`）: SCL = GPIO22、SDA = GPIO21、R16 ／ R17 4.7k（C23162）で 3.3V にプルアップ（モジュール側にあれば付けない）。J6 Grove AD（`MyLibrary:Grove AD`）: AD0 = GPIO32、AD1 = GPIO33（ADC1。Bluetooth 中も使える。デジタルにも使える）。どちらも VCC は DevKitC の 3V3（J2-1）、GND は共通 |
 | DevKitC のソケット | `MyLibrary:Espressif_ESP32-DevKitC_Socket_2x19_P2.54mm`（ジグザグでない、穴 1.0mm） |
 
 - LCSC 番号を入れていない部品: R5（750k）、R1 ／ R2 ／ R8 ／ R15（20k）、C10 ／ C19 ／ C20（220pF）。JLCPCB のツールで Basic から選ぶ
