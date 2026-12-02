@@ -252,3 +252,25 @@ v0.2.0 と同じ。ファームウェアは `CONFIG_BTR_DAC_PT8211`（LSB 詰め
 - LCSC 番号を入れていない部品: R5（750k）、R1 ／ R2 ／ R8 ／ R15（20k）、C10 ／ C19 ／ C20（220pF）。JLCPCB のツールで Basic から選ぶ
 - 手はんだ: U2（PT8211）、U5（LM4881MX）、U4（NJM2884U1-33、秋月）、RV1、C21 ／ C22、J1、J4、ソケット、スイッチ。JLCPCB のツールで BOM と POS の両方から外す
 - RK12L の図は「取付側から見た図」で、どちらの面から見たかがはっきりしない。フットプリントは正面図（軸の側から見て左から ②①1 2 3③）に合わせた。発注前に現物を基板の図に当てて確かめる
+
+## A1. 利用者が買うもの
+[115673]ESP32-DevKitC-32E ESP32-WROOM-32E開発ボード 4MB
+https://akizukidenshi.com/catalog/g/g115673/
+[105779]分割ロングピンソケット 1×42 (42P)
+https://akizukidenshi.com/catalog/g/g105779/
+[112802]PHコネクター ベース付ポスト トップ型 2P B2B-PH-K-S
+https://akizukidenshi.com/catalog/g/g112802/
+[112665]電池ボックス 単3×2本 PHコネクター付
+https://akizukidenshi.com/catalog/g/g112665/
+[117061]16bit2chDAコンバーター PT8211
+https://akizukidenshi.com/catalog/g/g117061/
+[107869]デュアル200mWオーディオ・パワーアンプIC LM4881MX
+https://akizukidenshi.com/catalog/g/g107869/
+[110673]低飽和型レギュレーター 3.3V500mA NJM2884U1-33
+https://akizukidenshi.com/catalog/g/g110673/
+[117473]基板取付用2連ボリューム A10kΩ
+https://akizukidenshi.com/catalog/g/g117473/
+[102460]3.5mm小型ステレオミニジャック 基板取付用
+https://akizukidenshi.com/catalog/g/g102460/
+[108426]電解コンデンサー 470μF16V105℃ ルビコンWXA
+https://akizukidenshi.com/catalog/g/g108426/

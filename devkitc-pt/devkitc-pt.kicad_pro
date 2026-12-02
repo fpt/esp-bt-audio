@@ -559,8 +559,8 @@
         "pattern": "/BAT*"
       },
       {
-        "netclass": "Default",
-        "pattern": ""
+        "netclass": "VDD",
+        "pattern": "+5V"
       }
     ]
   },
