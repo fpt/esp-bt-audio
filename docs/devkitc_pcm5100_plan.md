@@ -41,6 +41,7 @@ GPIO26/25/27 (BCK/WS/DIN) --> PCM5100A (U2) --> 470Ω + 2.2nF --> LINE_L / LINE_
 | 出力の切り替え | なし | JP1 ／ JP2（アンプ ／ ライン） |
 | GPIO18 | 未使用 | XSMT（PCM5100A のソフトミュート） |
 | DevKitC の 3V3（J2-1） | Grove の VCC | Grove の VCC と PCM5100A の DVDD |
+| VDDA の LDO | NJM2884U1-33（SOT-89-5、手はんだ） | LP5907MFX-3.3（U4、SOT-23-5、JLCPCB で実装）。EN は IN につなぐ。入力 1µF（C23）、出力 10µF（C14）はそのまま |
 
 ## 4. PCM5100A（U2）のつなぎ方
 
