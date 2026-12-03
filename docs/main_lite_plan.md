@@ -159,3 +159,19 @@ devkitc-pcm のソケットのフットプリント（`MyLibrary:Espressif_ESP32
 - [ ] 実装を JLCPCB に頼むか、手はんだにするか
 - [ ] 基板の名前とディレクトリ（仮に main-lite）
 - [ ] 手持ちのフルカラー LED の品種（WS2812B-V6 と仮定している。6 章）
+
+## 10. 回路図（2026-12-03）
+
+`main-lite/main-lite.kicad_sch`。main（`main/esp-bt-audio.kicad_sch`）を複製して作った。
+
+| 項目 | 内容 |
+|---|---|
+| 外したもの | i2s-power 基板のヘッダ（U3）、電源ボタンとラッチ（SW5、D1、D3、R9、R10）、電池の分圧（R6、R7、C3）、BT ボタン（SW6） |
+| 残したもの | ESP32-WROOM-32E（U1）、EN の 10k ＋ 1µF（R8、C7）、電源のコンデンサ（C1 10µF、C2 100nF、C5 100µF）、書き込みヘッダ（J1）、WS2812B-V6（D2、R5 220Ω、C6 100µF） |
+| LDO | RT9080-33（U2、`MyLibrary:Richtek_RT9080`、TSOT-23-5）。VIN と EN を +5V（J2-19）に、VOUT を +3V3 に。入力 10µF（C3）、出力 1µF（C4） |
+| ピンヘッダ | J2 ／ J3 を `Connector_Generic:Conn_01x19`（`PinHeader_1x19_P2.54mm_Vertical`）で 2 本。PCB で列の間隔を 25.4mm にする。並びは 5 章の表のとおり。J2-16〜18、J3-17〜19 は未接続 |
+| ネット名 | モジュールのピンはすべて GPIO の番号（IO0、IO34 など）にした。main で使っていた名前（BCLK、PWR_EN など）はベースボード側の役目なので、main-lite では使わない |
+| LED | D2 の DIN を GPIO16 に移した（main は GPIO14） |
+| 書き込みヘッダ | G0 ＝ IO0、TX ＝ IO3（ESP32 の RX）、RX ＝ IO1（ESP32 の TX）、EN、3V3、GND。main と同じ |
+
+LCSC 番号が未定の部品: RT9080-33（U2）。PCB は未作成。
