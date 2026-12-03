@@ -36,6 +36,9 @@ make monitor PORT=COM5
 
 - [docs/esp_bt_audio_receiver.md](docs/esp_bt_audio_receiver.md): whole-system design (power, pins, audio, controls, current budget, parts list)
 - [docs/i2s_audio_design.md](docs/i2s_audio_design.md): PT8211 + LM4881 audio stage
+- [docs/devkitc_pt8211_plan.md](docs/devkitc_pt8211_plan.md): study for a stand-in base board with PT8211 + LM4881 (5 V boost, LDO for the analog supply, volume pot) until the TAD5142 arrives
+- [docs/devkitc_pcm5100_plan.md](docs/devkitc_pcm5100_plan.md): the same stand-in board with a PCM5100A instead of the PT8211 (digital volume, no pot, LM4881 or line output by solder jumper)
+- [docs/main_lite_plan.md](docs/main_lite_plan.md): study for a simplified main board, pin compatible with the ESP32-DevKitC (ESP32-WROOM-32E, RT9080, no USB serial)
 
 ## Layout
 
