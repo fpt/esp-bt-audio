@@ -175,3 +175,13 @@ devkitc-pcm のソケットのフットプリント（`MyLibrary:Espressif_ESP32
 | 書き込みヘッダ | G0 ＝ IO0、TX ＝ IO3（ESP32 の RX）、RX ＝ IO1（ESP32 の TX）、EN、3V3、GND。main と同じ |
 
 LCSC 番号が未定の部品: RT9080-33（U2）。PCB は未作成。
+
+手はんだにするので、抵抗とコンデンサは THT にした（2026-12-03、rp-commander と同じフットプリント）。
+
+| 部品 | フットプリント |
+|---|---|
+| R5、R8 | `Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` |
+| C1、C2、C3、C4、C7（100nF〜10µF のセラミック） | `Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm` |
+| C5、C6（100µF） | `Capacitor_THT:CP_Radial_D5.0mm_P2.00mm`（電解。記号を C_Polarized にした。＋は +3V3 側） |
+
+LCSC 番号は外した。U2（RT9080、TSOT-23-5）と D2（WS2812B-V6、5050）は SMD のまま。

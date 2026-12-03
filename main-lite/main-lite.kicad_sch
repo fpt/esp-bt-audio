@@ -5,6 +5,183 @@
 	(uuid "d9214103-5e2e-4cb0-9fbe-5cc53bdbf845")
 	(paper "A4")
 	(lib_symbols
+		(symbol "Device:C_Polarized"
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0.254)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "C"
+				(at 0.635 2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "C_Polarized"
+				(at 0.635 -2.54 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0.9652 -3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Polarized capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "cap capacitor"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_fp_filters" "CP_*"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "C_Polarized_0_1"
+				(rectangle
+					(start -2.286 0.508)
+					(end 2.286 1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.778 2.286) (xy -0.762 2.286)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(polyline
+					(pts
+						(xy -1.27 2.794) (xy -1.27 1.778)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(rectangle
+					(start 2.286 -0.508)
+					(end -2.286 -1.016)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type outline)
+					)
+				)
+			)
+			(symbol "C_Polarized_1_1"
+				(pin passive line
+					(at 0 3.81 270)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at 0 -3.81 90)
+					(length 2.794)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 		(symbol "Connector_Generic:Conn_01x19"
 			(pin_names
 				(offset 1.016)
@@ -4377,7 +4554,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 36.5252 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -4410,7 +4587,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" ""
 			(at 35.56 54.61 0)
 			(hide yes)
 			(show_name no)
@@ -4626,7 +4803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 33.782 46.99 90)
 			(hide yes)
 			(show_name no)
@@ -4659,7 +4836,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C25804"
+		(property "LCSC" ""
 			(at 35.56 46.99 0)
 			(hide yes)
 			(show_name no)
@@ -5163,7 +5340,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 46.6852 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5196,7 +5373,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" ""
 			(at 45.72 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5223,7 +5400,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 66.04 36.83 0)
 		(unit 1)
 		(body_style 1)
@@ -5256,7 +5433,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 67.0052 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5289,7 +5466,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15008"
+		(property "LCSC" ""
 			(at 66.04 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -5347,7 +5524,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
 			(at 135.89 110.998 90)
 			(hide yes)
 			(show_name no)
@@ -5380,7 +5557,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C22962"
+		(property "LCSC" ""
 			(at 135.89 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5563,7 +5740,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C")
+		(lib_id "Device:C_Polarized")
 		(at 167.64 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -5596,7 +5773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_1206_3216Metric"
+		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
 			(at 168.6052 113.03 0)
 			(hide yes)
 			(show_name no)
@@ -5629,7 +5806,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15008"
+		(property "LCSC" ""
 			(at 167.64 109.22 0)
 			(hide yes)
 			(show_name no)
@@ -5767,7 +5944,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 56.8452 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -5800,7 +5977,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C14663"
+		(property "LCSC" ""
 			(at 55.88 36.83 0)
 			(hide yes)
 			(show_name no)
@@ -6176,7 +6353,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 142.24 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6209,7 +6386,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C19702"
+		(property "LCSC" ""
 			(at 142.24 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6435,7 +6612,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 182.88 40.64 0)
 			(hide yes)
 			(show_name no)
@@ -6468,7 +6645,7 @@
 				)
 			)
 		)
-		(property "LCSC" "C15849"
+		(property "LCSC" ""
 			(at 182.88 40.64 0)
 			(hide yes)
 			(show_name no)
