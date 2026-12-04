@@ -5740,7 +5740,7 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:C_Polarized")
+		(lib_id "Device:C")
 		(at 167.64 109.22 0)
 		(unit 1)
 		(body_style 1)
@@ -5762,7 +5762,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "100uF"
+		(property "Value" "100nF"
 			(at 171.45 110.4899 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5773,7 +5773,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
+		(property "Footprint" "Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm"
 			(at 168.6052 113.03 0)
 			(hide yes)
 			(show_name no)

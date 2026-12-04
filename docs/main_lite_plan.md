@@ -167,7 +167,7 @@ devkitc-pcm のソケットのフットプリント（`MyLibrary:Espressif_ESP32
 | 項目 | 内容 |
 |---|---|
 | 外したもの | i2s-power 基板のヘッダ（U3）、電源ボタンとラッチ（SW5、D1、D3、R9、R10）、電池の分圧（R6、R7、C3）、BT ボタン（SW6） |
-| 残したもの | ESP32-WROOM-32E（U1）、EN の 10k ＋ 1µF（R8、C7）、電源のコンデンサ（C1 10µF、C2 100nF、C5 100µF）、書き込みヘッダ（J1）、WS2812B-V6（D2、R5 220Ω、C6 100µF） |
+| 残したもの | ESP32-WROOM-32E（U1）、EN の 10k ＋ 1µF（R8、C7）、電源のコンデンサ（C1 10µF、C2 100nF、C5 100µF）、書き込みヘッダ（J1）、WS2812B-V6（D2、R5 220Ω、C6 100nF） |
 | LDO | RT9080-33（U2、`MyLibrary:Richtek_RT9080`、TSOT-23-5）。VIN と EN を +5V（J2-19）に、VOUT を +3V3 に。入力 10µF（C3）、出力 1µF（C4） |
 | ピンヘッダ | J2 ／ J3 を `Connector_Generic:Conn_01x19`（`PinHeader_1x19_P2.54mm_Vertical`）で 2 本。PCB で列の間隔を 25.4mm にする。並びは 5 章の表のとおり。J2-16〜18、J3-17〜19 は未接続 |
 | ネット名 | モジュールのピンはすべて GPIO の番号（IO0、IO34 など）にした。main で使っていた名前（BCLK、PWR_EN など）はベースボード側の役目なので、main-lite では使わない |
@@ -181,7 +181,9 @@ LCSC 番号が未定の部品: RT9080-33（U2）。PCB は未作成。
 | 部品 | フットプリント |
 |---|---|
 | R5、R8 | `Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal` |
-| C1、C2、C3、C4、C7（100nF〜10µF のセラミック） | `Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm` |
-| C5、C6（100µF） | `Capacitor_THT:CP_Radial_D5.0mm_P2.00mm`（電解。記号を C_Polarized にした。＋は +3V3 側） |
+| C1、C2、C3、C4、C6、C7（100nF〜10µF のセラミック） | `Capacitor_THT:C_Disc_D5.0mm_W2.5mm_P5.00mm` |
+| C5（100µF） | `Capacitor_THT:CP_Radial_D5.0mm_P2.00mm`（電解。記号を C_Polarized にした。＋は +3V3 側） |
+
+C6 は WS2812B（D2）のすぐ横の 100nF にした（2026-12-04）。LED 1 個に 100µF は要らない。3V3 のバルクは ESP32 側の C5（100µF）で足りる。
 
 LCSC 番号は外した。U2（RT9080、TSOT-23-5）と D2（WS2812B-V6、5050）は SMD のまま。
