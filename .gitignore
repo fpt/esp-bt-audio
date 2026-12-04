@@ -15,7 +15,7 @@ fp-lib-table
 *.dsn
 *.ses
 /.history/
-/*-backups/
+*-backups/
 
 ## Netlists/Exports
 *.net
