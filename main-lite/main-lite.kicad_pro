@@ -553,6 +553,10 @@
       {
         "netclass": "3V3",
         "pattern": "VDD"
+      },
+      {
+        "netclass": "3V3",
+        "pattern": "+5V"
       }
     ]
   },
