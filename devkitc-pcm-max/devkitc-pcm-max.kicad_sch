@@ -17703,7 +17703,7 @@
 				)
 			)
 		)
-		(property "Description" "ESP32-DevKitC-32E (ESP32-WROOM-32E) / ESP32-DevKitC-VE (WROVER-E), 38 pins. Pins 1-19 = J2-1..19, 20-38 = J3-1..19. On -VE, IO16/IO17 are used by PSRAM"
+		(property "Description" "Socket for ESP32-DevKitC-32E / -VE: 2x 1x19 female headers, P2.54mm, rows 25.4mm apart (verify on the board). Holes zigzag +-0.127mm (SparkFun Locking) so an unsoldered DevKitC header makes contact. Pin 1 (3V3) and pin 20 (GND) are at the antenna end"
 			(at 73.66 45.72 0)
 			(hide yes)
 			(show_name no)
