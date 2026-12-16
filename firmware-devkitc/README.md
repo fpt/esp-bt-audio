@@ -8,7 +8,7 @@ Derived from `../firmware` (main board + i2s-power v0.3.0, TAD5142); the Bluetoo
 is the same.
 
 Hardware: [../docs/devkitc_pcm5100_plan.md](../docs/devkitc_pcm5100_plan.md)
-(sections 4, 7 and 10.4), and [../docs/devkitc_pt8211_plan.md](../docs/devkitc_pt8211_plan.md)
+(sections 4, 7 and 10.4), and [../docs/devkitc_base_plan.md](../docs/devkitc_base_plan.md)
 for the battery, boost, latch, buttons and LEDs.
 
 ## Build and flash
