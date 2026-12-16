@@ -86,6 +86,9 @@ v0.3.0 i2s-power also drops the TP4056 module for an MCP73831 charger with a P-M
 path (USB-C, header VDD = VSYS: 4.6–4.9 V on USB). Main board R9 becomes 56k, so GPIO34
 (power button) must be read with the ADC (~1.5 V threshold), and GPIO35 reads VSYS, not
 the cell, on USB. The hardware notes above describe v0.2.0.
+On 2026-12-17 a devkitc-pcm-max board (PCM5100A + HT97220, amp side of JP1/JP2) with an
+ESP32-DevKitC and `firmware-devkitc` played music from USB or the battery with no audible
+noise; sound quality is below the TAD5142 but good enough (see `docs/devkitc_pcm5100_plan.md` 10.4).
 See `docs/v0.2.0_conclusion.md` and `docs/v0.3.0_plan.md`. The v0.1.0 bare
 PCBs (hand assembly) are untested; their GPIOs are the same, only the i2s-power header
 pin order differs. Open questions: WS2812B-V6 colour order, battery ADC accuracy, LM4881
