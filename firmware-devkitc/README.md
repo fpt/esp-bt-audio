@@ -59,7 +59,7 @@ Grove I2C connector and are unused.
 | yellow, short blip | waiting for the last phone |
 | yellow, on with short gaps | connected |
 | yellow, steady | playing |
-| red, short blip | battery low (< 3.3 V) |
+| red, short blip | battery low (< 2.4 V by default) |
 | red, steady | powering off |
 
 - After power-on the receiver is discoverable and reconnects to the last phone, until
@@ -69,10 +69,14 @@ Grove I2C connector and are unused.
 - The I2S clocks always run (the PCM5100A needs them before unmute and powers down if
   they stop for 1 s). When audio starts: amp on, 10 ms, XSMT high. 5 s after it stops:
   XSMT low, 10 ms for the mute ramp, amp off. Sample rate changes are muted the same way.
-- Automatic power-off: battery below 3.0 V, or 30 s without a connection
+- Automatic power-off: five consecutive battery readings below 2.1 V
+  (sampled once per second), or 30 s without a connection
   (`CONFIG_BTR_IDLE_OFF_SEC`, counted from power-on and from each disconnect). Each
   power-off logs its reason.
   Power-off mutes the DAC and shuts the amp down before releasing the latch.
+- The battery thresholds default to 2.4 V for the warning and 2.1 V for
+  power-off with two AA cells in series. Readings below 2.0 V are treated
+  as no battery connected.
 
 ## I2S format
 

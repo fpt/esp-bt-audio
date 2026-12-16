@@ -97,14 +97,14 @@ menu "BT Audio Receiver"
 
     config BTR_BAT_LOW_MV
         int "Low battery warning (mV)"
-        default 3300
+        default 2400
 
     config BTR_BAT_OFF_MV
         int "Power off below this battery voltage (mV)"
-        default 3000
+        default 2100
         help
-            The TPS61023 boost runs down to 0.5 V; the cell's protection cuts at
-            ~2.5 V. 3.0 V leaves a margin and ADC error.
+            Default for two AA cells in series, measured under load.
+            Keep this above 2000 mV, where readings are treated as no battery.
 
     config BTR_IDLE_OFF_SEC
         int "Power off after this long without a connection (s, 0 = never)"

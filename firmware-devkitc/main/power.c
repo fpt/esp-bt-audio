@@ -7,8 +7,8 @@
  *
  * The battery is read on GPIO35 (ADC1) through R11/R12 100k/100k. Below
  * CONFIG_BTR_BAT_LOW_MV the LED warns; below CONFIG_BTR_BAT_OFF_MV the board turns
- * itself off (the cell's protection cuts out much lower, ~2.5 V). There is no
- * charger on the board.
+ * itself off. The defaults are for two AA cells in series. There is no charger
+ * on the board.
  *
  * The power button (SW1) puts VBAT on R9 22k / R10 100k into GPIO34. Near the
  * power-off voltage that is barely a digital high, so GPIO34 is read with the ADC
@@ -68,8 +68,8 @@ static uint32_t read_battery_mv(void)
     }
     xSemaphoreGive(s_adc_lock);
     uint32_t mv = n ? (uint32_t)(sum / n) * 2 : 0;   /* 1/2 divider */
-    /* A LiPo never reads this low (its protection cuts at ~2.5 V): no battery,
-     * board fed from the DevKitC's USB. Report 0 so nothing powers off. */
+    /* Treat readings below the battery detection threshold as no battery,
+     * as when the board is fed from the DevKitC's USB. */
     return mv < NO_BAT_MV ? 0 : mv;
 }
 
