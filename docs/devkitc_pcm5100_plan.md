@@ -96,6 +96,8 @@ LCSC 番号が未定の部品（JLCPCB のツールで Basic を選ぶ）:
 
 ## 7. ファームウェアでやること
 
+`firmware-devkitc/` に実装した（2026-12-16、devkitc-pcm-max 向け、実機では未確認）。下の項目のほかに、アンプの SHDN の極性を Kconfig で選べる（MAX97220A ／ HT97220 は Low でオフ、LM4880 は High でオフ）。LED は赤（GPIO14）と黄（GPIO4）の点滅で状態を示す。電源ボタン（GPIO34）は ADC で読む。
+
 - devkitc-pcm 用のボード設定を作る。I2S は標準（Philips）形式、32 ビットスロット（TAD5142 版の設定に近い）。
 - I2S のクロックを出してから XSMT（GPIO18）を High にする。
 - 電源を切る前に XSMT を Low にし、少し待ってから電源ラッチを放す。データシート 11 章は、電源が落ちる 150 サンプル周期 ＋ 0.2ms 以上前に XSMT を Low にするよう求めている。
